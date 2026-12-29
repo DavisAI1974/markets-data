@@ -1,0 +1,860 @@
+diff --git a/root_real_time/__init__.py b/root_real_time/__init__.py
+index 14a8527..ac1d74d 100644
+--- a/root_real_time/__init__.py
++++ b/root_real_time/__init__.py
+@@ -1,8 +1,9 @@
+ """THE REAL-TIME ROOT, beside `root/` (entry N-28): only what the stack pieces need, made forward, one row at a time.
+-Slices 1 to 5 of its plan: the rows in, the prints, the two lines by the stored functions themselves, the humps'
+-beginnings, the lows and the starts, the calls with their standings and counts, the book and its two readings, the ten
+-members, the ten ways out of every line that is not apart,
+-and the rows of the stack calls, the stack closes and the stack lines. ITS OWN TEXT OPENS NOTHING."""
++The rows and columns of the three stack layers, made forward, one row at a time: the rows in, the prints, the two lines
++by the stored functions themselves and the flow over 300 seconds, the humps' beginnings, the lows and the starts, the
++calls with their standings and every form of the count, the book and its readings at the quote, over 2, 3, 5 and 10
++levels and whole, the members of a line of the stack lines, the ten ways out of every line that is not apart, and the
++rows of the stack calls, the stack closes and the stack lines. ITS OWN TEXT OPENS NOTHING."""
+ from .door import COLUMNS, RealTimeRoot
+ from .errors import RealTimeRootError
+ 
+diff --git a/root_real_time/book.py b/root_real_time/book.py
+index 1fc64a8..3fe790b 100644
+--- a/root_real_time/book.py
++++ b/root_real_time/book.py
+@@ -12,7 +12,9 @@ BOOK_COLUMNS = ("position_on_tape", "action", "side", "best_bid", "best_ask", "b
+                 "left_line_size_before", "left_line_size_after", "bid_total_size", "ask_total_size", "bid_levels",
+                 "ask_levels")
+ NONE = -1                                              # an empty whole number of a row
+-QUOTE, THREE = LEVELS.index(1), LEVELS.index(3)        # the two readings the pieces read, of the program's level counts
++# the two readings made here, at the quote and over the best 3 levels, of the program's level counts; `wide.py` makes those
++# over 2, 5 and 10 levels and of the whole book
++QUOTE, THREE = LEVELS.index(1), LEVELS.index(3)
+ 
+ 
+ def _whole(value) -> int:
+diff --git a/root_real_time/door.py b/root_real_time/door.py
+index 1f88792..fe35e7d 100644
+--- a/root_real_time/door.py
++++ b/root_real_time/door.py
+@@ -20,6 +20,9 @@ COLUMNS = ("position_on_tape", "received_time_ns", "exchange_event", "ends_excha
+            "ask_total_size", "bid_levels", "ask_levels")
+ STARTS_TABLE, CALLS_TABLE = 0, 1                       # `table` of a line in the stack lines
+ MEMBERS = TEN + WIDE + OF_THE_FORMS                    # the members of a line of the stack lines, each its own column `m__`
++# (column, name) of a line of the stack lines, made once: every row handed shares these column names, none makes its own
++_AT_THE_ORIGIN_COLUMNS = tuple((f"at_the_origin__{x}", x) for x in WAYS)
++_MEMBER_COLUMNS = tuple((f"m__{name}", name) for name in MEMBERS)
+ 
+ 
+ def _empty(value) -> bool:
+@@ -121,6 +124,9 @@ class RealTimeRoot:
+                     self.counted["d"].append((name, position, t))
+ 
+         self.wide.read(t, position, sided)
++        # (c) or (d) of the flow over 300 seconds, counted as the two lines' are, under its own name
++        if is_print and self.wide.flow.last_leaving == t:
++            self.counted["c" if sided else "d"].append((self.wide.flow.name, position, t))
+         if is_print:
+             held = len(self.starts)
+             self._print(len(self.prints.steps) - 1, steps, position, t)
+@@ -178,8 +184,8 @@ class RealTimeRoot:
+                "dipole_at_the_origin": STANDS[on_side(d60, sd)], "origin_position_on_tape": position, "origin_received_ns": t,
+                "origin_own_quote_steps": None if own is None else sd * own,
+                "origin_other_quote_steps": None if other is None else sd * other}
+-        row.update({f"at_the_origin__{x}": closed.get(x) for x in WAYS})
+-        row.update({f"m__{name}": words[name] for name in MEMBERS})
++        row.update({column: closed.get(x) for column, x in _AT_THE_ORIGIN_COLUMNS})
++        row.update({column: words[name] for column, name in _MEMBER_COLUMNS})
+         return row
+ 
+     def _to_the_ways(self, table: int, key: int, sd: int, carried, d60, bid, ask) -> dict:
+@@ -228,6 +234,7 @@ class RealTimeRoot:
+             prints = (self.prints.times, self.prints.positions)
+             for own in self.lines.values():
+                 own.leaving_before(until, None, prints)
++            self.wide.leaving_before(until, None)      # the flow over 300 seconds: its reads are written beside theirs
+         self.ended = True
+         self.tallies["ways_open_at_the_end"] = self.ways.still_open()
+         return {"stack-lines": [], "stack-calls": [], "stack-closes": []}
+diff --git a/root_real_time/members.py b/root_real_time/members.py
+index 8507a85..b982cdc 100644
+--- a/root_real_time/members.py
++++ b/root_real_time/members.py
+@@ -2,6 +2,8 @@
+ `root.swing_fitting.the_starts`, `the_calls` and `_look_ahead_at`, `root.fitting_counts.calls_table` and
+ `root.swing_trades`, forward. A member a table does not hold is said by the stored program's word for that. Each is given
+ as its words (handed); the values of the ten are kept inside too."""
++from sys import intern
++
+ from .names import EMPTY, FORMS, MEAN, NOT_HERE, SIGN_WORDS, STANDS, TURN_LINES, WITH
+ 
+ DIPOLE_WITH = "dipole_with_at_the_origin"
+@@ -46,7 +48,7 @@ def _of_the_forms(words: dict, values: dict, family: str, counts, turn: int) ->
+     """One family over every form: the count of that form in `counts` times `turn` (`counts` None: the count is not
+     there), its word by its sign (a fraction's sign is its numerator's). The values of the members among the ten are kept."""
+     for form in FORMS:
+-        name = family.format(form)
++        name = intern(family.format(form))             # one string for a column's name, however many lines hold it
+         words[name] = _sign(None if counts is None else turn * counts[form].numerator)
+         if name in TEN:
+             values[name] = None if counts is None else turn * counts[form]
+diff --git a/root_real_time/names.py b/root_real_time/names.py
+index 068ebcd..929432e 100644
+--- a/root_real_time/names.py
++++ b/root_real_time/names.py
+@@ -3,7 +3,7 @@ class or a module (held by `tests/root_real_time/test_text.py`)."""
+ from root.calendar import NS_PER_SECOND
+ from root.crypto_ng_tick import BUY, SELL, TRADE
+ from root.fitting_counts import EMPTY, SIGN_WORDS
+-from root.fitting_walk import A_TRADE, AT_ORIGIN, FLIPS, LEAVING, NO_LIFE, NOT_FLIPS, NOT_HERE
++from root.fitting_walk import A_TRADE, AT_ORIGIN, FLIPS, LEAVING, NO_LIFE, NONE_YET, NOT_FLIPS, NOT_HERE
+ from root.leg_renders import LINES as SPANS
+ from root.look_ahead import CLEAR, LEVELS
+ from root.stack_layers import AT_THE_ORIGIN_WORDS, WAYS_AT_THE_ORIGIN
+diff --git a/root_real_time/wide.py b/root_real_time/wide.py
+index 7266410..9e0b910 100644
+--- a/root_real_time/wide.py
++++ b/root_real_time/wide.py
+@@ -5,12 +5,14 @@ Everything is carried: nothing walks back over the rows, the prints or the calls
+ member a line does not hold is said by the stored program's word for that (NOT_HERE); a stored empty cell by EMPTY.
+ The door feeds it at each step; a call's words are made for every call, of any kind, at its origin."""
+ from bisect import bisect_left, bisect_right
++from sys import intern
+ 
++from .errors import RealTimeRootError
+ from .lines import Line
+ from .members import _sign, side as on_side
+-from .names import (BACK_OF, BACK_OF_NOT_CLOSED, EMPTY, EXTREME, FLOW_SECONDS, HALT_EASTERN, HOLD_STATES,
+-                    LEVEL_WORDS, LEVELS, LOW_IS, NO_LOW_LINE, NO_LOW_OPENING, NOT_HERE, NS_PER_SECOND, OPEN_EASTERN,
+-                    STANDS, TO, WITH)
++from .names import (A_TRADE, AT_THE_ORIGIN_WORDS, BACK_OF, BACK_OF_NOT_CLOSED, EMPTY, EXTREME, FLOW_SECONDS,
++                    HALT_EASTERN, HOLD_STATES, LEAVING, LEVEL_WORDS, LEVELS, LOW_IS, NO_LIFE, NO_LOW_LINE, NO_LOW_OPENING,
++                    NONE_YET, NOT_HERE, NS_PER_SECOND, OPEN_EASTERN, STANDS, TO, WITH)
+ 
+ LINES_OF = ("line20", "line60")
+ # held by the table of starts alone
+@@ -36,7 +38,8 @@ BOTH = ("origin_own_quote_steps_from_the_bail_level", "origin_other_quote_steps_
+         *(f"origin_{name}" for name in BOOK_NAMES + LINE_NAMES), "later_extreme_so_far",
+         "start_steps_from_the_trade_days_first_print", "origin_hold_state")
+ WIDE = STARTS_ONLY + CALLS_ONLY + BOTH
+-assert all(k in LEVELS for k in SIZE_LEVELS)
++if not all(k in LEVELS for k in SIZE_LEVELS):
++    raise RealTimeRootError("the stored program's level counts do not hold the ones made here")
+ 
+ 
+ def _truth(value) -> str:
+@@ -156,7 +159,7 @@ class Wide:
+                                                                         else LOW_IS[2])
+             f = self.stay_first[low_at]
+             why_no_low = NO_LOW_OPENING if f == 0 else None if sd * q[f - 1] > sd * q[f] else NO_LOW_LINE
+-        call["wide"] = dict(p=len(q) - 1, began_by="trades leaving" if hump["leaving"] else "a trade", came_from=came_from,
++        call["wide"] = dict(p=len(q) - 1, began_by=LEAVING if hump["leaving"] else A_TRADE, came_from=came_from,
+                             value=hump["value"], moved=moved, first=self.first[name], low_is=low_is, why_no_low=why_no_low)
+ 
+     def closes(self, closes: list) -> None:
+@@ -221,10 +224,10 @@ class Wide:
+         words = self._so_far(sd, p)
+         own, other = (bid, ask) if sd == 1 else (ask, bid)
+         for name, quote in (("own", own), ("other", other)):
+-            words[f"origin_{name}_quote_steps_from_the_bail_level"] = _sign(
++            words[intern(f"origin_{name}_quote_steps_from_the_bail_level")] = _sign(
+                 None if quote is None or level is None else sd * quote - level)
+         words["origin_line60"] = STANDS[on_side(d60, sd)]
+-        words.update({f"origin_{name}": WITH[sd * state] for name, state in readings.items()})
++        words.update({intern(f"origin_{name}"): WITH[sd * state] for name, state in readings.items()})
+         words["origin_hold_state"] = EMPTY
+         if hold:
+             q, last = self.prints.steps, len(self.prints.steps) - 1
+@@ -238,22 +241,22 @@ class Wide:
+         for line, value in zip(LINES_OF, (e20, d60)):
+             call = self.calls.last(line)
+             tail = dict.fromkeys(("is", "still_stands", "seen_at_its_tick", "began_by", "came_from", "is_a_flip"), EMPTY)
+-            four, moved, first = "none yet", EMPTY, EMPTY
++            four, moved, first = NONE_YET, EMPTY, EMPTY
+             if call is not None:
+                 made = call["wide"]
+                 with_ = call["sd"] * sd
+                 stands = on_side(value, 1) == call["sd"]
+                 tail.update({"is": WITH[with_], "still_stands": _truth(stands), "seen_at_its_tick": _truth(call["seen"]),
+                              "began_by": made["began_by"], "came_from": made["came_from"], "is_a_flip": _truth(call["flip"])})
+-                four = ("against the trade" if with_ == -1 else
++                four = (WITH[-1] if with_ == -1 else
+                         "with the trade and still standing" if stands else "with the trade and gone")
+                 if call["counts"] is not None:
+                     moved = _sign(None if made["moved"] is None else sd * made["moved"])
+                     first = WITH[made["first"] * sd]
+-            words.update({f"{line}_last_call_{name}": word for name, word in tail.items()})
+-            words[f"{line}_last_call_in_four_words"] = four
+-            words[f"origin_{line}_steps_a_contract_moved_price_with_less_against"] = moved
+-            words[f"origin_{line}_first_flip_is"] = first
++            words.update({intern(f"{line}_last_call_{name}"): word for name, word in tail.items()})
++            words[intern(f"{line}_last_call_in_four_words")] = four
++            words[intern(f"origin_{line}_steps_a_contract_moved_price_with_less_against")] = moved
++            words[intern(f"origin_{line}_first_flip_is")] = first
+             if line == "line20":
+                 words["line20_last_call_low_steps_from_the_bail_level"] = _sign(
+                     None if call is None or call["level"] is None else sd * call["sd"] * call["level"] - start["level"])
+@@ -277,7 +280,7 @@ class Wide:
+         if b2 is not None and position > b2[0]:
+             for name, now, then in (("own", bid if sd == 1 else ask, b2[1] if sd == 1 else b2[2]),
+                                     ("other", ask if sd == 1 else bid, b2[2] if sd == 1 else b2[1])):
+-                words[f"back_of_{name}_quote_steps_from_bail_2"] = _sign(
++                words[intern(f"back_of_{name}_quote_steps_from_bail_2")] = _sign(
+                     None if now is None or then is None else sd * now - sd * then)
+         return words
+ 
+@@ -287,7 +290,7 @@ class Wide:
+         own = bid if sd == 1 else ask
+         words.update(other_kinds_at_this_print_side_and_bail_level=start["others"] or EMPTY,
+                      low_level_at_the_event_end=self.low_level.get((start["low"], sd), EMPTY),
+-                     life_at_the_quote=(EMPTY if apart else "no life at the quote" if own is not None and sd * own < level
++                     life_at_the_quote=(EMPTY if apart else AT_THE_ORIGIN_WORDS[NO_LIFE] if own is not None and sd * own < level
+                                         else "life at the quote"),
+                      the_first_second_after_the_open=("in the first second after 18:00"
+                                                       if (t - self.opens) / NS_PER_SECOND < 1 else "after it"))
+diff --git a/tests/agent_program/test_real_time_feed.py b/tests/agent_program/test_real_time_feed.py
+index b2e2cbe..3ba94b5 100644
+--- a/tests/agent_program/test_real_time_feed.py
++++ b/tests/agent_program/test_real_time_feed.py
+@@ -9,6 +9,8 @@ import datetime as dt
+ import json
+ import os
+ import resource
++import shutil
++import subprocess
+ import time
+ from pathlib import Path
+ 
+@@ -135,10 +137,10 @@ def go_folder(tmp_path: Path) -> Path:
+     return folder
+ 
+ 
+-def write_go(path: Path, runs: dict, day: dt.date = TRADE_DAY, **more) -> Path:
++def write_go(path: Path, runs: dict, day: dt.date = TRADE_DAY, given_by: str = "a check of the build", **more) -> Path:
+     from_ns, to_ns = trade_day_bounds(day)
+     path.write_text(json.dumps(dict(
+-        go_id=f"a-check-of-the-real-time-feed-{DAY}", given_by="a check of the build", his_words="none: a check's go",
++        go_id=f"a-check-of-the-real-time-feed-{DAY}", given_by=given_by, his_words="none: a check's go",
+         given_at="2026-12-27", runs_allowed_by_mode=runs, **more,
+         allows=dict(program=feed.PROGRAM, trade_day=day.isoformat(), stretch=dict(from_ns=from_ns, to_ns=to_ns),
+                     answers=False))))
+@@ -163,6 +165,58 @@ def test_18_a_go_whose_runs_are_used_up(tmp_path, capsys, wall, rows_of_the_day)
+     said(f"the first run of the go ran in {time.monotonic() - began:.1f} s and is recorded")
+     refused(capsys, args(wall, tmp_path / "out2", "the-book-alone", rows_of_the_day, go=go, platform=PLATFORM), "allows 1 run")
+     assert runs.read_text().splitlines() == lines and not (tmp_path / "out2").exists()
++    copy = go.parent / "go-under-another-name.json"    # B-1 (i): the used go copied under another name in its folder
++    shutil.copy(go, copy)
++    refused(capsys, args(wall, tmp_path / "out3", "the-book-alone", rows_of_the_day, go=copy, platform=PLATFORM), "allows 1 run")
++    assert not (go.parent / (copy.name + ".runs.jsonl")).exists() and not (tmp_path / "out3").exists()
++    assert runs.read_text().splitlines() == lines
++    said("(B-1) the used go copied under another name is refused and writes no record")
++
++
++def git(tree: Path, *words) -> None:
++    subprocess.run(["git", "-C", str(tree), "-c", "user.name=a check", "-c", "user.email=check@localhost",
++                    "-c", "commit.gpgsign=false", *words], check=True, capture_output=True,
++                   env=dict(os.environ, GIT_OPTIONAL_LOCKS="0"))
++
++
++def test_b1_b2_a_go_that_is_no_checks_is_held_to_git(tmp_path):
++    """Only the go file is read (`read_run_go`): no row is read and no trader is built."""
++    tree = tmp_path / "tree"                           # the check's own scratch work tree
++    folder = tree / "paper-trading" / "go"
++    folder.mkdir(parents=True)
++    by = "the build's check of the pin, not a go"
++    stacks = tmp_path / "stacks.json"
++    stacks.write_text("[]")
++
++    def read(path: Path, mode: str = "the-book-alone") -> dict:
++        return feed.read_run_go(PLATFORM, path, TRADE_DAY, FROM_NS, TO_NS, mode)
++
++    plain = write_go(folder / "plain.json", {"the-book-alone": 1}, given_by=by)
++    with pytest.raises(feed.Stop, match="tracked there and equal"):          # no git work tree
++        read(plain)
++    git(tree, "init", "-q")
++    git(tree, "commit", "-q", "--allow-empty", "-m", "empty")
++    with pytest.raises(feed.Stop, match="tracked there and equal"):          # untracked
++        read(plain)
++    unnamed = write_go(folder / "trader.json", {"with-the-trader": 1}, given_by=by)
++    named = write_go(folder / "trader-named.json", {"with-the-trader": 1}, given_by=by,
++                     stacks_file_sha256=feed.sha256(stacks))
++    lower = tree / "lower" / "paper-trading" / "go"
++    lower.mkdir(parents=True)
++    below = write_go(lower / "plain.json", {"the-book-alone": 1}, given_by=by)
++    git(tree, "add", "-A")
++    git(tree, "commit", "-q", "-m", "the goes")
++    held = read(plain)
++    assert held["allowed"] == 1 and held["committed"]["path"] == "paper-trading/go/plain.json"
++    with pytest.raises(feed.Stop, match="tracked there and equal"):          # a folder of the name, not the tree's own
++        read(below)
++    with pytest.raises(feed.Stop, match="names no file of stacks"):          # B-2
++        read(unnamed, "with-the-trader")
++    assert read(named, "with-the-trader")["stacks_file_sha256"] == feed.sha256(stacks)
++    plain.write_text(plain.read_text() + "\n")
++    with pytest.raises(feed.Stop, match="tracked there and equal"):          # changed after its commit
++        read(plain)
++    said("(B-1, B-2) a go that is no check's is read only as HEAD holds it; a trader's go names its file of stacks")
+ 
+ 
+ def test_20_the_hand_over_equals_what_the_walk_lays_from_the_placed_layers(tmp_path, wall):
+@@ -338,3 +392,87 @@ def test_b1_b2_b5_b6_the_compares_difference_paths_on_real_differences(tmp_path)
+     doubled = [d for d in found2 if d["column"] == "row made twice"]
+     assert len(doubled) == 1 and doubled[0]["section"] == "stack-lines" and len(found2) == len(found) + 1
+     said(f"(B5) a row written twice is one difference more: {len(found2)} against {len(found)}")
++    held_to_the_new_sections(tmp_path, header, doc, found, doc2, out)
++
++
++KEY_OF_A_LINE = "counted_case_of_the_lists_second_thing_on_this_line_at_or_before_it"
++KEY_OF_ANY = "counted_case_of_the_lists_second_thing_of_any_line_at_or_before_it"
++
++
++def attached_as_the_rule_says(differences: list, counted: dict) -> None:
++    cases = [(p, name) for case in counted.values() for name, p, _ in case]
++    for d in differences:
++        named = d["line"] in ("line20", "line60", "flow300")
++        before = [] if d["tick"] is None else [p for p, n in cases if d["tick"] >= p and (not named or n == d["line"])]
++        got = d.get(KEY_OF_A_LINE if named else KEY_OF_ANY)
++        assert (got if named or got is None else got["position"]) == (min(before) if before else None), d
++        assert (KEY_OF_ANY if named else KEY_OF_A_LINE) not in d, d
++
++
++def held_to_the_new_sections(tmp_path, header: dict, doc: dict, found: list, doc2: dict, out: list) -> None:
++    """B-3, B-4, B-5, B-7 on the run of the test above and on scratch copies of it."""
++    run = tmp_path / "run"
++    ticked = [d["tick"] for d in found if d["tick"] is not None]
++    assert doc["first_difference"]["tick"] == min(ticked)                                           # B-4
++    counted = header["counts"]["the_second_thing"]
++    attached_as_the_rule_says(found, counted)
++    first = min(found, key=lambda d: (d["tick"] is None, d["tick"] or 0))
++    # the compare's own rule on the run's real differences, handed one case at the place of the first of them
++    report = compare.Report({"c": [("line20", first["tick"], first["tick"])]})
++    report.differences = [{k: v for k, v in d.items() if not k.startswith("counted_case")} for d in found]
++    report.finish()
++    attached_as_the_rule_says(report.differences, report.counted)
++    unnamed = sum(KEY_OF_ANY in d for d in report.differences)
++    assert unnamed
++    rows = sum(header["given"].values())
++    assert doc["sections"]["when handed"] == dict(doc["sections"]["when handed"], rows_held=rows, differences=0)  # B-5
++    assert doc2["sections"]["when handed"]["rows_held"] == rows + 1
++    assert (run / f"real-time-inside-reads-flow300-{DAY}.parquet").exists()                          # B-3
++    assert any(f"reads-flow300-{DAY}" in said_ for said_ in doc["not_compared"])
++    assert doc["sections"]["stack-closes"]["not_made_columns"] == []                                 # B-7
++    # the sided trades left out of this run are stored ticks with no made value, and only they are
++    assert all(sorted(doc["sections"][f"values {n}"]["stored_ticks_with_no_made_value"]) == sorted(out) for n in ("line20", "line60"))
++    assert doc["sections"]["fitting calls"]["columns_absent_from_a_row"] == {}
++
++    copy, held = tmp_path / "short", tmp_path / "stored"
++    copy.mkdir(), held.mkdir()
++    keys = json.loads((tmp_path / "compare" / "key-map.json").read_text())
++    values = f"real-time-inside-values-{DAY}.parquet"
++    calls = f"real-time-inside-calls-{DAY}.parquet"
++    origins = f"real-time-inside-calls-at-the-origin-{DAY}.parquet"
++    left_out = {}
++    for path in run.iterdir():
++        if path.name == values:                        # one real row of the made values left out
++            t = pq.read_table(path)
++            left_out["tick"] = t.column("position_on_tape")[0].as_py()
++            pq.write_table(t.slice(1), copy / path.name)
++        elif path.name == calls:                       # one made column left out
++            t = pq.read_table(path)
++            pq.write_table(t.drop_columns(["count__the_mean_of_the_four_at_0_9"]), copy / path.name)
++        elif path.name == origins:                     # one real origin of a matched call left out
++            t = pq.read_table(path)
++            k = next(i for i, key in enumerate(t.column("key").to_pylist()) if str(key) in keys)
++            left_out["call"] = keys[str(t.column("key")[k].as_py())]
++            pq.write_table(pa.concat_tables([t.slice(0, k), t.slice(k + 1)]), copy / path.name)
++        else:
++            (copy / path.name).symlink_to(path)
++    closes = f"stack-closes-{DAY}.parquet"
++    for path in ROWS.iterdir():
++        if path.name == closes:                        # one stored column of its own again, under another name
++            t = pq.read_table(path)
++            pq.write_table(t.append_column("way_again", t.column("way")), held / path.name)
++        else:
++            (held / path.name).symlink_to(path.resolve())
++    assert compare.main(["--run", str(copy), "--stored", str(held), "--out", str(tmp_path / "compare-short")]) == 0
++    doc3 = json.loads((tmp_path / "compare-short" / "compare.json").read_text())
++    sections = doc3["sections"]
++    assert sections["stack-closes"]["not_made_columns"] == ["way_again"]
++    assert all(sorted(sections[f"values {n}"]["stored_ticks_with_no_made_value"]) == sorted([*out, left_out["tick"]])
++               for n in ("line20", "line60"))
++    assert left_out["call"] in sections["fitting calls"]["calls_whose_origin_was_not_made"]
++    absent = sections["fitting calls"]["columns_absent_from_a_row"]
++    assert list(absent) == ["flips_buying_less_selling_the_mean_of_the_four_at_0_9"] and absent[list(absent)[0]]["made"] > 0
++    said(f"(B-3, B-4, B-5, B-7) first difference at tick {doc['first_difference']['tick']}; counted (c) {len(counted['c'])}, "
++         f"(d) {len(counted['d'])} on this run; with one case handed to the compare's rule, {unnamed} differences of no named "
++         f"line carry it; rows held to when they were handed {rows}; a stored column, a stored tick, an origin and an absent "
++         "column are each named")
+diff --git a/tests/root_real_time/test_text.py b/tests/root_real_time/test_text.py
+index 9a0fbb8..5d7e6ea 100644
+--- a/tests/root_real_time/test_text.py
++++ b/tests/root_real_time/test_text.py
+@@ -18,7 +18,7 @@ OPENS = re.compile(r"(?<![\w.])open\(")
+ TAKEN = {"root.calendar": {"NS_PER_SECOND", "OPEN_EASTERN", "HALT_EASTERN"},
+          "root.crypto_ng_tick": {"BUY", "SELL", "TRADE"},
+          "root.fitting_counts": {"EMPTY", "SIGN_WORDS", "BACK_OF_NOT_CLOSED"},
+-         "root.fitting_walk": {"A_TRADE", "AT_ORIGIN", "FLIPS", "LEAVING", "NO_LIFE", "NOT_FLIPS", "NOT_HERE"},
++         "root.fitting_walk": {"A_TRADE", "AT_ORIGIN", "FLIPS", "LEAVING", "NO_LIFE", "NONE_YET", "NOT_FLIPS", "NOT_HERE"},
+          "root.leg_renders": {"LINES"},
+          "root.look_ahead": {"CLEAR", "LEVELS", "FLOW_SECONDS"},
+          "root.stack_layers": {"AT_THE_ORIGIN_WORDS", "WAYS_AT_THE_ORIGIN"},
+diff --git a/tools/decider/real_time_compare.py b/tools/decider/real_time_compare.py
+index c77b9f0..02dcd5e 100644
+--- a/tools/decider/real_time_compare.py
++++ b/tools/decider/real_time_compare.py
+@@ -9,15 +9,19 @@ every column made) and what was made inside against the stored line files, the r
+ table and the fitting's two tables. CALLS ARE MATCHED by line, tick and way, then by their order inside the tick, never by
+ the hump's number; the map of keys is written. Reads are matched by (moment, made by a trade or by trades leaving) and
+ humps by (line, moment, side). A NUMBER THAT ONLY MOVED (a read's place in its line, a hump's number) is written once, where
+-it moves, as `number`. A row made twice, or stored twice, is a difference. (b) With --stored-trades, the trader's records
+-against it, field for field, the calls' keys translated by that map, and each stack's counts of the two headers
+-(`stack_compare.COUNTS`). NOT COMPARED in (b): the order of the records, `stack-differences.jsonl`, the sums a header holds
++it moves, as `number`. A row made twice, or stored twice, is a difference. WHEN a made row of the three layers was handed
++is held too (its own section, `when handed`): at its origin's place, its call's tick or its close's place. (b) With
++--stored-trades, the trader's records against it, field for field, the calls' keys translated by that map, and each
++stack's counts of the two headers (all of `stack_trader.COUNT_NAMES`). NOT COMPARED in (b): the order of the records, `stack-differences.jsonl`, the sums a header holds
+ and every other field of a header.
+ 
+ EVERY DIFFERENCE is written whole in `differences.jsonl`, one a line, with its tick, its row and both values. THE FIRST OF
+-EACH LINE, named in `compare.json`, is the earliest by place on the tape over all sections; a counted case of the list's
+-second thing is attached only to differences at or after it. A run that stopped is said to have stopped. What the stored
+-layers hold that is not made is listed with its counts.
++EACH LINE, named in `compare.json`, is the earliest by place on the tape over all sections, and ONE FIRST over all of
++them. A counted case of the list's second thing is attached only to differences at or after it: of its own line where the
++difference's label names a line, else (the stack lines and closes, the starts, the trades) the earliest of any line. A run
++that stopped is said to have stopped. NAMED, each under its own name: a stored column or way not made, a stored tick of a
++line's values with no made value, a call whose origin was not made, a column absent from a row (which is not an empty
++one), and a file made that has nothing stored to be held to.
+ """
+ from __future__ import annotations
+ 
+@@ -32,10 +36,14 @@ import numpy as np
+ 
+ from root import crypto_ng_tick as CT
+ from root import tape
++from root_real_time.calls import KEY_ROOM, NAMES
+ from root_real_time.ways import WAYS
+-from tools.decider.stack_compare import COUNTS
+-from tools.decider.stack_trader import refuse_afterwards
++from tools.decider.stack_trader import COUNT_NAMES, refuse_afterwards
+ 
++FLOW_LINE = "flow300"                                  # no stored reads of it
++NAMED_LINES = (*NAMES, FLOW_LINE)                      # a difference's label that names a line
++CASE_OF_ITS_LINE = "counted_case_of_the_lists_second_thing_on_this_line_at_or_before_it"
++CASE_OF_ANY_LINE = "counted_case_of_the_lists_second_thing_of_any_line_at_or_before_it"
+ LINE_FILES = {"line20": "crypto-ng-tick-line-20s-{}.parquet", "line60": "crypto-ng-tick-lean-60s-{}.parquet"}
+ RESEARCH_COLUMN = {"line20": "exhaustion_20s", "line60": "dipole_60s"}
+ HUMP_COLUMNS = ["line", "hump", "direction", "began_received_ns", "began_by", "value_at_the_beginning", "print_position_on_tape"]
+@@ -79,6 +87,8 @@ class Report:
+         """`counted`: the counted cases of the list's second thing, {case: [(line, position, received)]}; `place_of`: the
+         place on the tape of the first tick at or after a moment, for a row that holds a moment and no place."""
+         self.differences, self.sections, self.first, self.counted, self.place_of = [], {}, {}, counted, place_of
++        self.overall = None
++        self.absent = {}                               # {section: {column: {"made" or "stored": rows without it}}}
+ 
+     def differ(self, section: str, group: str, tick, row, column: str, made, stored, moment=None) -> None:
+         if tick is None and moment is not None:
+@@ -86,27 +96,45 @@ class Report:
+         self.differences.append(dict(section=section, line=group, tick=tick, row=row, column=column, made=made, stored=stored))
+ 
+     def finish(self) -> None:
+-        """After every section: the first of each line is the earliest by place on the tape (a difference with no place
+-        stands after those that have one); a counted case is attached only to differences at or after it."""
+-        first = {}
++        """After every section: the first of each line, and the one first of all, are the earliest by place on the tape (a
++        difference with no place stands after those that have one); a counted case is attached only to differences at or
++        after it."""
++        first, overall = {}, None
+         for k, d in enumerate(self.differences):
+             order = (d["tick"] is None, d["tick"] if d["tick"] is not None else 0, k)
+             if d["line"] not in first or order < first[d["line"]][0]:
+                 first[d["line"]] = (order, d)
++            if overall is None or order < overall[0]:
++                overall = (order, d)
++        earliest = {}                                  # line -> the place of its first counted case
++        for case in self.counted.values():
++            for name, position, _ in case:
++                earliest[name] = min(position, earliest.get(name, position))
++        any_line = min(((p, name) for name, p in earliest.items()), default=None)
+         for d in self.differences:
+             d["after_the_first_of_its_line"] = d is not first[d["line"]][1]
+-            cases = [p for case in self.counted.values() for name, p, _ in case
+-                     if name == d["line"] and d["tick"] is not None and d["tick"] >= p]
+-            if cases:
+-                d["counted_case_of_the_lists_second_thing_on_this_line_at_or_before_it"] = min(cases)
+-        self.first = {g: dict(tick=d["tick"], section=d["section"], row=d["row"], column=d["column"]) for g, (_, d) in first.items()}
++            if d["tick"] is None:
++                continue
++            if d["line"] in NAMED_LINES:
++                if d["line"] in earliest and d["tick"] >= earliest[d["line"]]:
++                    d[CASE_OF_ITS_LINE] = earliest[d["line"]]
++            elif any_line is not None and d["tick"] >= any_line[0]:
++                d[CASE_OF_ANY_LINE] = dict(line=any_line[1], position=any_line[0])
++        said = lambda d: dict(tick=d["tick"], section=d["section"], row=d["row"], column=d["column"])
++        self.first = {g: said(d) for g, (_, d) in first.items()}
++        self.overall = None if overall is None else dict(said(overall[1]), line=overall[1]["line"])
+ 
+     def said(self, section: str, **figures) -> None:
++        figures["columns_absent_from_a_row"] = self.absent.get(section, {})
+         figures["differences"] = sum(1 for d in self.differences if d["section"] == section)
+         self.sections[section] = figures
+ 
+     def values(self, section: str, group: str, tick, row, ours: dict, theirs: dict, columns) -> int:
+         for c in columns:
++            for side, held in (("made", ours), ("stored", theirs)):
++                if c not in held:                      # absent is not empty: named apart
++                    rows = self.absent.setdefault(section, {}).setdefault(c, {})
++                    rows[side] = rows.get(side, 0) + 1
+             if ours.get(c) != theirs.get(c):
+                 self.differ(section, group, tick, row, c, ours.get(c), theirs.get(c))
+         return len(columns)
+@@ -175,9 +203,12 @@ def the_calls(rep: Report, run: Path, stored: Path, n: str, call_columns) -> dic
+     for s in missing:
+         rep.differ("stack-calls", s["line"], s["tick_position_on_tape"], f"stored call {s['call_line']}", "row", None, "stored")
+     keys = {m["call_line"]: s["call_line"] for m, s in pairs}
+-    order = [keys[k] for k in sorted(keys)]
++    ordered = sorted(keys)
++    order = [keys[k] for k in ordered]
+     if order != sorted(order):
+-        rep.differ("stack-calls", "line20", None, "the keys", "order", "real-time keys", "not in the stored order")
++        out_of_order = next(k for k, before, stored_number in zip(ordered[1:], order, order[1:]) if stored_number < before)
++        rep.differ("stack-calls", NAMES[out_of_order // KEY_ROOM], None, "the keys", "order", "real-time keys",
++                   "not in the stored order")
+     stored_columns = columns_in(stored / f"stack-calls-{n}.parquet")
+     rep.said("stack-calls", made=len(made), stored=len(theirs), matched=len(pairs), values_compared=values,
+              not_made_columns=[c for c in stored_columns if c not in call_columns])
+@@ -239,10 +270,29 @@ def the_closes(rep: Report, run: Path, stored: Path, n: str, keys: dict, lines:
+     by_way = collections.Counter((s["way"], kinds.get((s["table"], s["key"]), "no line")) for s in theirs)
+     rep.said("stack-closes", made=len(made), stored=len(theirs), values_compared=values,
+              not_made_ways=sorted({way for way, _ in by_way} - set(WAYS)),
++             not_made_columns=[c for c in columns_in(stored / f"stack-closes-{n}.parquet") if c not in close_columns],
+              stored_rows_by_way_and_kind={f"{way} | {kind}": v for (way, kind), v in sorted(by_way.items())})
+ 
+ 
+-def the_reads_and_values(rep: Report, run: Path, stored: Path, n: str) -> None:
++def the_hand_over(rep: Report, run: Path, n: str) -> None:
++    """When every made row of the three layers was handed: at its origin's place, its call's tick, its close's place."""
++    held = 0
++    of_a_table = lambda r: f"table {r['table']}"
++    for layer, own, identity, named, group in (
++            ("stack-lines", "origin_position_on_tape", ("table", "key"), (), of_a_table),
++            ("stack-calls", "tick_position_on_tape", ("call_line",), ("line",), lambda r: r["line"]),
++            ("stack-closes", "close_position_on_tape", ("table", "key", "way"), (), of_a_table)):
++        columns = [*identity, *named, own, "given_at_position_on_tape"]
++        for r in read(run / f"real-time-{layer}-{n}.parquet", columns):
++            held += 1
++            given = r["given_at_position_on_tape"]
++            if given is None or given != r[own]:
++                rep.differ("when handed", group(r), r[own], f"{layer} row {tuple(r[c] for c in identity)}",
++                           "given_at_position_on_tape", given, r[own])
++    rep.said("when handed", rows_held=held)
++
++
++def the_reads_and_values(rep: Report, run: Path, stored: Path, n: str, day: dt.date) -> None:
+     for name, file in LINE_FILES.items():
+         made = read(run / f"real-time-inside-reads-{name}-{n}.parquet")
+         theirs = read(stored / "crypto-ng-tick" / file.format(n))
+@@ -271,6 +321,7 @@ def the_reads_and_values(rep: Report, run: Path, stored: Path, n: str) -> None:
+                 rep.differ("values line20", "line20", r["position_on_tape"], "tick", "row stored twice", "stored", "stored")
+             research[r["position_on_tape"]] = r
+     rep.keyed("values line20", made, lambda m: m["position_on_tape"], lambda m: "line20", lambda m: m["position_on_tape"], "made")
++    ticks = {p for p, _ in tape.rows_for_calculations(stored, day, [])}   # the stored rows that are ticks of the trade day
+     for name, column in RESEARCH_COLUMN.items():
+         values = 0
+         for m in made:
+@@ -280,7 +331,9 @@ def the_reads_and_values(rep: Report, run: Path, stored: Path, n: str) -> None:
+                 continue
+             values += rep.values(f"values {name}", name, m["position_on_tape"], f"tick {m['position_on_tape']}",
+                                  {column: m[name]}, s, (column,))
+-        rep.said(f"values {name}", ticks=len(made), values_compared=values)
++        with_a_value = {m["position_on_tape"] for m in made}
++        rep.said(f"values {name}", ticks=len(made), values_compared=values,
++                 stored_ticks_with_no_made_value=sorted(p for p in research if p in ticks and p not in with_a_value))
+ 
+ 
+ def the_humps(rep: Report, run: Path, stored: Path, n: str) -> None:
+@@ -354,7 +407,7 @@ def the_fitting_calls(rep: Report, run: Path, stored: Path, n: str, keys: dict)
+     origins = rep.keyed("fitting calls", read(run / f"real-time-inside-calls-at-the-origin-{n}.parquet"), lambda r: r["key"],
+                         lambda r: r["line"], lambda r: r["origin_position"], "made")
+     b1 = rep.keyed("fitting calls", [r for r in read(run / f"real-time-inside-b1-{n}.parquet") if r["table"] == 1],
+-                   lambda r: r["key"], lambda r: "line20", lambda r: r["position"], "made")
++                   lambda r: r["key"], lambda r: NAMES[r["key"] // KEY_ROOM], lambda r: r["position"], "made")
+     b1 = {k: r["position"] for k, r in b1.items()}
+     columns = (["call_line", "line", "hump", "direction", "is_a_flip", "tick_position_on_tape", "seen_at_its_tick", "low_price",
+                 "no_way_out_read", "origin_position_on_tape", "origin_line20", "origin_last_call_line", "b1_position_on_tape",
+@@ -364,7 +417,7 @@ def the_fitting_calls(rep: Report, run: Path, stored: Path, n: str, keys: dict)
+     at = rep.keyed("fitting calls", table, lambda r: r["call_line"], lambda r: r["line"],
+                    lambda r: r["tick_position_on_tape"], "stored")
+     with_a_tick = {r["call_line"] for r in table if r["tick_position_on_tape"] is not None}
+-    values, met, offsets = 0, set(), {}
++    values, met, offsets, unmade = 0, set(), {}, []
+     for c in made:
+         line, key = c["line"], c["key"]
+         s = at.get(keys.get(key))
+@@ -390,8 +443,13 @@ def the_fitting_calls(rep: Report, run: Path, stored: Path, n: str, keys: dict)
+             ours[column], theirs[column] = c[f"standing__{short}"], s[column]
+         for form in FORMS[line]:
+             name = f"flips_buying_less_selling_{form}"
+-            ours[name], theirs[name] = c.get(f"count__{form}"), s[name]
++            theirs[name] = s[name]
++            if f"count__{form}" in c:                  # where it is not, `values` names it as absent
++                ours[name] = c[f"count__{form}"]
+         o = origins.get(key)
++        if o is None and s["origin_position_on_tape"] is not None:
++            unmade.append(s["call_line"])
++            rep.differ("fitting calls", line, c["tick"], f"call {key}", "origin", None, s["origin_position_on_tape"])
+         if o is not None:
+             ours.update(no_way_out_read=o["no_way_out_read"], origin_position_on_tape=o["origin_position"])
+             theirs.update(no_way_out_read=s["no_way_out_read"] or "", origin_position_on_tape=s["origin_position_on_tape"])
+@@ -403,11 +461,12 @@ def the_fitting_calls(rep: Report, run: Path, stored: Path, n: str, keys: dict)
+             theirs.update({COUNT_MEMBER: v, "origin_line20": s["origin_line20"], **{m: s[m] for m in SIZES}})
+             if o["no_way_out_read"] == "":
+                 ours["b1_position_on_tape"], theirs["b1_position_on_tape"] = b1.get(key), s["b1_position_on_tape"]
+-        values += rep.values("fitting calls", line, c["tick"], f"call {key}", ours, theirs, tuple(ours)) + 1
++        values += rep.values("fitting calls", line, c["tick"], f"call {key}", ours, theirs, tuple(theirs)) + 1
+     for number in sorted(with_a_tick - met):
+         rep.differ("fitting calls", at[number]["line"], at[number]["tick_position_on_tape"], f"stored call {number}", "row",
+                    None, "stored")
+-    rep.said("fitting calls", made=len(made), stored_with_a_tick=len(with_a_tick), values_compared=values)
++    rep.said("fitting calls", made=len(made), stored_with_a_tick=len(with_a_tick), values_compared=values,
++             calls_whose_origin_was_not_made=unmade)
+ 
+ 
+ def the_trades(rep: Report, run: Path, stored_trades: Path, keys: dict) -> None:
+@@ -443,7 +502,7 @@ def the_trades(rep: Report, run: Path, stored_trades: Path, keys: dict) -> None:
+         if len(a) != len(b):
+             rep.differ("trades", "stacks", None, "headers", "stacks", len(a), len(b))
+         for k, (x, y) in enumerate(zip(a, b)):
+-            counted += rep.values("trades", "stacks", None, f"stack {k}", x, y, COUNTS)
++            counted += rep.values("trades", "stacks", None, f"stack {k}", x, y, COUNT_NAMES)
+     else:
+         not_compared.append(f"each stack's counts: a header is missing ({[str(p) for p in headers if not p.exists()]})")
+     rep.said("trades", made=len(made), stored=len(theirs), values_compared=values, counts_of_stacks_compared=counted,
+@@ -489,13 +548,16 @@ def main(argv=None) -> int:
+     keys = the_calls(rep, run, stored, n, CALL_COLUMNS)
+     lines, kinds = the_lines(rep, run, stored, n, keys, LINE_COLUMNS)
+     the_closes(rep, run, stored, n, keys, lines, kinds, CLOSE_COLUMNS)
+-    the_reads_and_values(rep, run, stored, n)
++    the_hand_over(rep, run, n)
++    the_reads_and_values(rep, run, stored, n, day)
+     the_humps(rep, run, stored, n)
+     the_starts(rep, run, stored, n)
+     the_fitting_calls(rep, run, stored, n, keys)
+     if args.stored_trades:
+         the_trades(rep, run, Path(args.stored_trades), keys)
+     rep.finish()
++    not_compared = [f"{p.name}: no stored reads of the flow over 300 seconds"
++                    for p in sorted(run.glob(f"real-time-inside-reads-{FLOW_LINE}-{n}.parquet"))]
+     out.mkdir(parents=True, exist_ok=True)
+     (out / "key-map.json").write_text(json.dumps({str(k): v for k, v in keys.items()}) + "\n")
+     with open(out / "differences.jsonl", "x", encoding="utf8") as f:
+@@ -504,9 +566,10 @@ def main(argv=None) -> int:
+     (out / "compare.json").write_text(json.dumps(dict(trade_day=day.isoformat(), run=str(run.resolve()),
+                                                      stored=str(stored.resolve()), sections=rep.sections,
+                                                      the_run_stopped=header.get("stop"),
+-                                                     differences=len(rep.differences), first_difference_of_each_line=rep.first),
++                                                     differences=len(rep.differences), first_difference=rep.overall,
++                                                     first_difference_of_each_line=rep.first, not_compared=not_compared),
+                                                 indent=1, default=str) + "\n")
+-    print(json.dumps({s: {k: v for k, v in f.items() if not k.startswith("not_made")} for s, f in rep.sections.items()}))
++    print(json.dumps(dict(sections=rep.sections, not_compared=not_compared)))
+     if "stop" in header:
+         print(f"THE RUN STOPPED: what is compared is not a whole run: {header['stop']}")
+     print(f"differences: {len(rep.differences)}")
+diff --git a/tools/decider/real_time_feed.py b/tools/decider/real_time_feed.py
+index 1434e8a..94d1b7d 100644
+--- a/tools/decider/real_time_feed.py
++++ b/tools/decider/real_time_feed.py
+@@ -18,14 +18,18 @@ MODES: `the-book-alone` (no calculation); `facts-only` (no trader; every fact an
+ the tick as the walk lays the three placed layers; needs a go).
+ 
+ THE GO: a file in a folder named `go` under `paper-trading`, read by the platform's `read_go` for this program, trade day
+-and stretch; beside it `runs_allowed_by_mode`, held here: one line a run in `<go file>.runs.jsonl`; where it names
+-`stacks_file_sha256`, the file of stacks given must be that one. A go whose `given_by` begins "a check" runs only the book
+-alone, on a build day. The rows are counted, the stretch checked and a file of stacks given is loaded BEFORE the go's run is
+-recorded. Without a go only trade days 2023-10-03 and 2023-10-17 run, in the first two modes. Trade days 2023-10-18 and
++and stretch; beside it `runs_allowed_by_mode`, held here: one line a run in `<go file>.runs.jsonl`, and a go's runs of a
++mode are counted by its `go_id` over EVERY `*.runs.jsonl` of the go file's folder, whatever a file is named. Where it names
++`stacks_file_sha256`, the file of stacks given must be that one; in the mode with the trader it must name one. A go whose
++`given_by` begins "a check" runs only the book alone, on a build day. ANY OTHER GO IS HELD TO GIT: its file lies in the
++folder `paper-trading/go` of a git work tree, is tracked there and equals what that work tree's HEAD holds (one call,
++`git rev-parse`), and the run's header records the work tree, HEAD's commit, the path and the blob. The rows are counted,
++the stretch checked and a file of stacks given is loaded BEFORE the go's run is recorded. Without a go only trade days 2023-10-03 and 2023-10-17 run, in the first two modes. Trade days 2023-10-18 and
+ 2023-10-16 are refused with or without a go. Gross: no fee, fill or slippage.
+ 
+ A STOP IN THE MIDDLE OF A RUN (a book row that does not hold, a row out of place, a stop of the trader) writes the facts
+-made so far and a header that names the stop and its place, with `whole_run` false; the exit code is 1.
++made so far and a header that names the stop and its place, with `whole_run` false; the exit code is 1. So does a failure
++while the facts are written: the header names it and the files that were written.
+ """
+ from __future__ import annotations
+ 
+@@ -34,8 +38,10 @@ import datetime as dt
+ import fcntl
+ import hashlib
+ import json
++import os
+ import re
+ import resource
++import subprocess
+ import sys
+ import time
+ import traceback
+@@ -108,6 +114,25 @@ def go_folder_holds(path) -> bool:
+     return folder.name == "go" and folder.parent.name == "paper-trading"
+ 
+ 
++def committed_go(path: Path, raw: bytes) -> dict:
++    """Where git holds this go file: it lies in `paper-trading/go` of a work tree, and what HEAD holds there is these very
++    bytes. One `git` call; stops otherwise."""
++    env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")}
++    env["GIT_OPTIONAL_LOCKS"] = "0"
++    done = subprocess.run(["git", "-C", str(path.parent), "rev-parse", "--show-toplevel", "HEAD", f"HEAD:./{path.name}"],
++                          capture_output=True, text=True, env=env)
++    refusal = (f"refused: the go file {path} is no check's, so it must lie in the folder `paper-trading/go` of a git work "
++               "tree, tracked there and equal to what HEAD holds")
++    if done.returncode != 0:
++        raise Stop(f"{refusal} (git said: {' '.join(done.stderr.split())})")
++    tree, head, blob = done.stdout.splitlines()
++    if path.parent != Path(tree).resolve() / "paper-trading" / "go":
++        raise Stop(f"{refusal} (its work tree is {tree})")
++    if hashlib.sha1(b"blob %d\0" % len(raw) + raw).hexdigest() != blob:
++        raise Stop(f"{refusal} (the file differs from what HEAD {head} holds)")
++    return dict(work_tree=tree, head=head, path=f"paper-trading/go/{path.name}", blob=blob)
++
++
+ def read_run_go(platform, path, day: dt.date, from_ns: int, to_ns: int, mode: str) -> dict:
+     """The go read by the platform's own `read_go` for this program, trade day and stretch, and its runs of this mode."""
+     if not go_folder_holds(path):
+@@ -133,25 +158,34 @@ def read_run_go(platform, path, day: dt.date, from_ns: int, to_ns: int, mode: st
+     if check and day not in BUILD_DAYS:
+         raise Stop(f"refused: the go {go['go_id']!r} is a check's: it opens only the build days "
+                    f"{[d.isoformat() for d in BUILD_DAYS]}")
++    committed = None if check else committed_go(Path(path).resolve(), raw)
+     named = doc.get("stacks_file_sha256")
+     if named is not None and not (isinstance(named, str) and re.fullmatch(r"[0-9a-f]{64}", named)):
+         raise Stop(f"the go {go['go_id']!r}: stacks_file_sha256 is a sha256 in lower case hex")
+-    return dict(go, allowed=runs[mode], stacks_file_sha256=named)
++    if mode == MODES[2] and named is None:
++        raise Stop(f"refused: the go {go['go_id']!r} names no file of stacks: a go of {mode!r} names its file")
++    return dict(go, allowed=runs[mode], stacks_file_sha256=named, committed=committed)
+ 
+ 
+ def take_a_run(go: dict, mode: str, out: Path) -> None:
+     """One line appended to `<go file>.runs.jsonl` before any row is read; refused, writing nothing, when the go's runs of
+-    this mode are used up."""
+-    path = Path(go["file"] + ".runs.jsonl")
+-    with open(path, "a+", encoding="utf8") as f:
+-        fcntl.flock(f, fcntl.LOCK_EX)
+-        f.seek(0)
+-        used = [json.loads(line) for line in f.read().splitlines() if line.strip()]
+-        n = sum(1 for r in used if r["go_id"] == go["go_id"] and r["mode"] == mode)
++    this mode, counted over every record of runs in the go file's folder, are used up. The folder itself is locked."""
++    path = Path(go["file"]).resolve()
++    record = path.parent / (path.name + ".runs.jsonl")
++    folder = os.open(path.parent, os.O_RDONLY)
++    try:
++        fcntl.flock(folder, fcntl.LOCK_EX)
++        used = [json.loads(line) for held in sorted(path.parent.glob("*.runs.jsonl"))
++                for line in held.read_text(encoding="utf8").splitlines() if line.strip()]
++        n = sum(1 for r in used if r.get("go_id") == go["go_id"] and r.get("mode") == mode)
+         if n >= go["allowed"]:
+-            raise Stop(f"refused: the go {go['go_id']!r} allows {go['allowed']} run(s) of {mode!r} and {n} are recorded in {path}")
+-        f.write(json.dumps(dict(go_id=go["go_id"], go_file_sha256=go["sha256"], mode=mode,
+-                                utc_start=dt.datetime.now(dt.timezone.utc).isoformat(), out=str(out.resolve()))) + "\n")
++            raise Stop(f"refused: the go {go['go_id']!r} allows {go['allowed']} run(s) of {mode!r} and {n} are recorded in "
++                       f"the folder {path.parent}")
++        with open(record, "a", encoding="utf8") as f:
++            f.write(json.dumps(dict(go_id=go["go_id"], go_file_sha256=go["sha256"], mode=mode,
++                                    utc_start=dt.datetime.now(dt.timezone.utc).isoformat(), out=str(out.resolve()))) + "\n")
++    finally:
++        os.close(folder)
+ 
+ 
+ def stored_rows(rows: Path, day: dt.date):
+@@ -264,7 +298,7 @@ def inside(real, values: dict) -> dict:
+     """{kind: (rows, the columns)} of what was made inside, each row with the place on the tape it was made at (empty: a
+     read, or a hump, of trades leaving after the trade day's last tick)."""
+     out = {}
+-    for name, own in real.lines.items():
++    for name, own in (*real.lines.items(), (real.wide.flow.name, real.wide.flow)):
+         out[f"reads-{name}"] = ([dict(r, given_at_position_on_tape=r["seen"]) for r in own.reads],
+                                 ("moment", "trade", "left", "bought", "sold", "flow", "nothing_traded", "position", "seen"))
+     out["values"] = ([dict(position_on_tape=p, line20=a, line60=b, given_at_position_on_tape=p)
+@@ -280,8 +314,8 @@ def inside(real, values: dict) -> dict:
+         if s["origin_position"] is not None:
+             origins.append(dict(number=s["number"], no_start=s["no_start"], origin_position=s["origin_position"],
+                                 origin_received=s["origin_received"], given_at_position_on_tape=s["origin_position"],
+-                                **{f"word__{m}": v for m, v in s.get("words", {}).items()},
+-                                **{f"value__{m}": v for m, v in s.get("values", {}).items()}))
++                                **{sys.intern(f"word__{m}"): v for m, v in s.get("words", {}).items()},
++                                **{sys.intern(f"value__{m}"): v for m, v in s.get("values", {}).items()}))
+     out["starts"] = (starts, ("number", "prefix", "kind", "sd", "level", "print", "print_position", "print_received"))
+     out["starts-at-the-origin"] = (origins, ("number", "no_start", "origin_position", "origin_received"))
+     at_tick, at_origin = [], []
+@@ -297,8 +331,8 @@ def inside(real, values: dict) -> dict:
+                 row = dict(key=c["key"], line=c["line"], hump=c["hump"], origin_position=c["origin_position"],
+                            origin_received=c["origin_received"], no_way_out_read=c["no_way_out_read"], broke=c["broke"],
+                            given_at_position_on_tape=c["origin_position"])
+-                row.update({f"word__{m}": v for m, v in c.get("words", {}).items()})
+-                row.update({f"value__{m}": v for m, v in c.get("values", {}).items()})
++                row.update({sys.intern(f"word__{m}"): v for m, v in c.get("words", {}).items()})
++                row.update({sys.intern(f"value__{m}"): v for m, v in c.get("values", {}).items()})
+                 at_origin.append(row)
+     out["calls"] = (at_tick, ("key", "line", "hump", "sd", "flip", "tick", "level", "seen_at_its_tick"))
+     out["calls-at-the-origin"] = (at_origin, ("key", "line", "hump", "origin_position", "origin_received", "no_way_out_read",
+@@ -308,13 +342,21 @@ def inside(real, values: dict) -> dict:
+     return out
+ 
+ 
+-def write_facts(out: Path, day: dt.date, feed: Feed) -> None:
++def write_facts(out: Path, day: dt.date, feed: Feed, written: list) -> None:
++    """Writes every fact and what was made inside; the name of each file goes into `written` once it stands. The rows of a
++    layer are let go as soon as their file is written."""
+     n = f"{day:%Y%m%d}"
++
++    def write(kind: str, rows: list, columns) -> None:
++        name = f"real-time-{kind}-{n}.parquet"
++        _write(out / name, rows, columns)
++        written.append(name)
++
+     for layer, columns in GIVEN:
+-        _write(out / f"real-time-{layer}-{n}.parquet", feed.given[layer], [*columns, "given_at_position_on_tape"])
++        write(layer, feed.given[layer], [*columns, "given_at_position_on_tape"])
++        feed.given[layer] = []
+     for kind, (rows, first) in inside(feed.real, feed.values).items():
+-        _write(out / f"real-time-inside-{kind}-{n}.parquet", rows,
+-               _columns_of(rows, (*first, "given_at_position_on_tape")))
++        write(f"inside-{kind}", rows, _columns_of(rows, (*first, "given_at_position_on_tape")))
+ 
+ 
+ def counts(real) -> dict:
+@@ -434,7 +476,9 @@ def main(argv=None) -> int:
+                   package={p.name: sha256(p) for p in sorted(PACKAGE.glob("*.py"))}, trade_day=day.isoformat(),
+                   rows_folder=str(rows.resolve()), folder_files={p.name: sha256(p) for p in files}, mode=args.mode,
+                   from_ns=args.from_ns, to_ns=args.to_ns,
+-                  go=NO_GO if go is None else dict(go_id=go["go_id"], sha256=go["sha256"]), rows_in_the_files=total)
++                  go=NO_GO if go is None else dict(go_id=go["go_id"], sha256=go["sha256"],
++                                                   **({"committed": go["committed"]} if go["committed"] else {})),
++                  rows_in_the_files=total)
+     if args.mode == "the-book-alone":
+         header.update(book_alone(rows, day))
+         status = 1 if header["first_row_that_differs"] else 0
+@@ -459,10 +503,17 @@ def main(argv=None) -> int:
+                 walk.close()
+         header["whole_run"] = "stop" not in header
+         if feed is not None:
+-            write_facts(out, day, feed)
++            given, written = {layer: len(feed.given[layer]) for layer, _ in GIVEN}, []
++            try:
++                write_facts(out, day, feed, written)
++            except Exception as e:                         # the header still stands, and names the stop and what was written
++                traceback.print_exc()
++                failed = dict(stop_of(e, feed), while_the_facts_were_written=True)
++                header["stop_while_writing" if "stop" in header else "stop"] = failed
++                header["whole_run"] = False
+             header.update(seat=feed.seat_said, book_seat=feed.real.book.seated, rows_walked_of_the_trade_day=feed.ticks,
+                           rows_walked_outside_it=feed.outside, warm_ticks_of_the_walk=walk.warm_ticks,
+-                          given={layer: len(feed.given[layer]) for layer, _ in GIVEN}, counts=counts(feed.real))
++                          given=given, facts_written=written, counts=counts(feed.real))
+         status = 0 if header["whole_run"] else 1
+     header.update(seconds=round(time.time() - began, 3),
+                   memory_at_most_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1))

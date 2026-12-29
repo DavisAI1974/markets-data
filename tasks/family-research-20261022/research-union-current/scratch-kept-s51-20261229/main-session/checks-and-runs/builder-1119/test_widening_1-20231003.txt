@@ -1,0 +1,28 @@
+
+[20231003] walked 879497 stored rows; given {'stack-lines': 30659, 'stack-calls': 7158, 'stack-closes': 273065}; {'clears_inside_the_trade_day': 0, 'ticks_with_a_side_of_the_book_empty': 0, 'most_starts_waiting': 13, 'most_calls_waiting': 9, 'most_lines_open': 2997, 'ways_open_at_the_end': {'b1': 1198, 'bq': 789, 'b2': 1323, 'b3': 2460, 'x1': 7, 'x2': 331, 'x3p': 23, 'x3q': 12, 'j1': 7, 'j2': 7}}; memory at most so far 1204 MB
+
+[20231003] stack-lines: 30659 rows against 30659 stored, 338 columns, 0 differences; by table and kind {(0, 'above'): 6906, (0, 'at the low'): 10572, (0, 'back'): 3697, (0, 'higher, under the higher low'): 1122, (0, 'higher, under the low'): 1204, (1, 'the calls of line20 that are not flips'): 1101, (1, 'the calls of line60 that are not flips'): 613, (1, 'the flips of line20'): 3478, (1, 'the flips of line60'): 1966}; memory at most so far 2352 MB
+
+[20231003] stack-lines: at_the_origin__ filled by way {'b1': 0, 'bq': 7559, 'b2': 0, 'b3': 0, 'x1': 0, 'x2': 0, 'x3p': 0, 'x3q': 7559, 'j1': 0, 'j2': 0}; memory at most so far 2352 MB
+.
+[20231003] stack-closes: 273065 rows against 273065 stored, 5 columns, 0 differences; by way {'b1': 28236, 'b2': 28111, 'b3': 26974, 'bq': 21086, 'j1': 29427, 'j2': 29427, 'x1': 29427, 'x2': 29103, 'x3p': 29411, 'x3q': 21863}; memory at most so far 2352 MB
+
+[20231003] most lines open at once 2997; not apart 29434; open at the end by way {'b1': 1198, 'bq': 789, 'b2': 1323, 'b3': 2460, 'x1': 7, 'x2': 331, 'x3p': 23, 'x3q': 12, 'j1': 7, 'j2': 7}; memory at most so far 2352 MB
+.
+[20231003] stack-calls: 7158 rows, 465270 values, the five plain columns among them, 0 differences; memory at most so far 2352 MB
+.
+[20231003] prefix up to row 107523 (at a close of the print bail): {'stack-lines': 6321, 'stack-calls': 2094, 'stack-closes': 53095}, 0 differences; memory at most so far 2995 MB
+
+[20231003] prefix up to row 274381 (just before a close of the quote bail): {'stack-lines': 12443, 'stack-calls': 3368, 'stack-closes': 106429}, 0 differences; memory at most so far 2995 MB
+
+[20231003] prefix up to row 410522 (at a close of the guard's quote form): {'stack-lines': 16600, 'stack-calls': 4210, 'stack-closes': 144572}, 0 differences; memory at most so far 2995 MB
+
+[20231003] prefix up to row 522211 (just after a handover): {'stack-lines': 20002, 'stack-calls': 4832, 'stack-closes': 175971}, 0 differences; memory at most so far 2995 MB
+
+[20231003] prefix up to row 666953 (at an origin of a call that was not made before): {'stack-lines': 24632, 'stack-calls': 5732, 'stack-closes': 217867}, 0 differences; memory at most so far 2995 MB
+
+[20231003] prefix up to row 731128 (at an origin closed at it): {'stack-lines': 26656, 'stack-calls': 6198, 'stack-closes': 235843}, 0 differences; memory at most so far 2995 MB
+.
+4 passed in 93.21s (0:01:33)
+PEAK seconds=93.5 mb=2996 rc=0
+EXIT=0 2026-12-29T11:09:05Z

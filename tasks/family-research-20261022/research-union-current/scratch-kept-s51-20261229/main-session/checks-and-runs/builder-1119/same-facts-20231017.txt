@@ -1,0 +1,26 @@
+real-time-inside-b1-20231017.parquet: then 26493 rows x 4 columns, now 26493 x 4; same columns True, same types True; the same table True
+real-time-inside-calls-20231017.parquet: then 6413 rows x 69 columns, now 6413 x 69; same columns True, same types True; the same table True
+real-time-inside-calls-at-the-origin-20231017.parquet: then 6413 rows x 326 columns, now 6413 x 326; same columns True, same types True; the same table True
+real-time-inside-humps-20231017.parquet: then 6413 rows x 14 columns, now 6413 x 14; same columns True, same types True; the same table True
+real-time-inside-reads-line20-20231017.parquet: then 61425 rows x 10 columns, now 61425 x 10; same columns True, same types True; the same table True
+real-time-inside-reads-line60-20231017.parquet: then 61421 rows x 10 columns, now 61421 x 10; same columns True, same types True; the same table True
+real-time-inside-starts-20231017.parquet: then 22180 rows x 9 columns, now 22180 x 9; same columns True, same types True; the same table True
+real-time-inside-starts-at-the-origin-20231017.parquet: then 22180 rows x 328 columns, now 22180 x 328; same columns True, same types True; the same table True
+real-time-inside-values-20231017.parquet: then 845246 rows x 4 columns, now 845246 x 4; same columns True, same types True; the same table True
+real-time-stack-calls-20231017.parquet: then 6413 rows x 66 columns, now 6413 x 66; same columns True, same types True; the same table True
+real-time-stack-closes-20231017.parquet: then 253846 rows x 6 columns, now 253846 x 6; same columns True, same types True; the same table True
+real-time-stack-lines-20231017.parquet: then 28593 rows x 339 columns, now 28593 x 339; same columns True, same types True; the same table True
+files that are new: ['real-time-inside-reads-flow300-20231017.parquet']
+the compare's figures of then that differ now: []; differences then 0, now 0
+new sections: {'when handed': {'rows_held': 288852, 'columns_absent_from_a_row': {}, 'differences': 0}}
+new figures: {'stack-calls': {'columns_absent_from_a_row': {}}, 'stack-lines': {'columns_absent_from_a_row': {}}, 'stack-closes': {'not_made_columns': [], 'columns_absent_from_a_row': {}}, 'reads line20': {'columns_absent_from_a_row': {}}, 'reads line60': {'columns_absent_from_a_row': {}}, 'values line20': {'stored_ticks_with_no_made_value': [], 'columns_absent_from_a_row': {}}, 'values line60': {'stored_ticks_with_no_made_value': [], 'columns_absent_from_a_row': {}}, 'humps': {'columns_absent_from_a_row': {}}, 'starts': {'columns_absent_from_a_row': {}}, 'fitting calls': {'calls_whose_origin_was_not_made': [], 'columns_absent_from_a_row': {}}}
+not compared: ['real-time-inside-reads-flow300-20231017.parquet: no stored reads of the flow over 300 seconds'] ; first difference: None
+header given: the same
+header counts: the same
+header rows_walked_of_the_trade_day: the same
+header rows_walked_outside_it: the same
+header whole_run: the same
+header go: the same
+header memory_at_most_mb then 3940.2, now 1971.1; seconds then 168.852, now 148.63
+PEAK seconds=0.7 mb=772 rc=0
+EXIT=0 2026-12-29T11:29:39Z
