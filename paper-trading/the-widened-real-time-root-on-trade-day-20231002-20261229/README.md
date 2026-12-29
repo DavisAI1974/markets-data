@@ -30,3 +30,5 @@ and 2,546 of line60; lines added to the ways 27,716; the most lines open at once
 
 Kept here: the 12 files of what was made and the header (`the-calculations/`), the compare (`compare/`), the two logs, the script (`run_the_one_run_and_its_compare.sh`).
 Gross; no fee, fill model or slippage; provisional.
+
+A MARK ON THE GO FILE (auditor run 1116, 2026-12-29): under `his_words_beside_it` the sentence beginning "(d) THE MAIN SESSION holds the widened version" is a sentence of the session's page, which he gave as his first message; it is not a sentence he wrote for this run. The go file is not changed (its sha256 stands in the record of its one run).
