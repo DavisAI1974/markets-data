@@ -1,0 +1,1117 @@
+diff --git a/tests/agent_program/test_agent_question.py b/tests/agent_program/test_agent_question.py
+index b403076..2aac3ef 100644
+--- a/tests/agent_program/test_agent_question.py
++++ b/tests/agent_program/test_agent_question.py
+@@ -26,13 +26,15 @@ import numpy as np
+ import pytest
+ 
+ from root import fitting_walk as FW
++from root_real_time.door import MEMBERS
+ from tools.decider import agent_question as aq
+ from tools.decider import agent_sample as sample
++from tools.decider import real_time_feed as rtf
+ from tools.decider import stack_trader as st
+ from .test_real_time_cut_tape import CUTS, DAY, ROWS, TRADE_DAY, cuts  # noqa: F401  (the cut check's own cuts)
+ 
+ WALL = Path(os.environ.get("AQ_WALL", "/home/user/out/s52/wall")) / DAY
+-OUT = Path(os.environ.get("AQ_OUT", "/home/user/out/r1122/outputs/q"))
++OUT = Path(os.environ.get("AQ_OUT", "/home/user/out/r1125/outputs/q"))
+ DATA = Path(os.environ.get("MARKETS_DATA", "/home/user/markets-data"))
+ STACKS = Path(os.environ.get("AQ_STACKS", DATA / "tasks/family-research-20261022/research-union-current/scratch-kept-s49-20261227/"
+                              "main-session/first-paper-run/first-paper-run-stacks.json"))
+@@ -196,7 +198,8 @@ def walked(cuts):
+     scratch.mkdir(parents=True, exist_ok=True)
+     R = dict(questions=0, lines=0, handed_lines={}, asked_lines={}, unmatched=[], bad_state=[], bad_stacks=[], held=[0] * len(stacks),
+              passing=[0] * len(stacks), closes_handed=[], closes_in=[], two_ways=[], fixed_first={}, fixed_last={}, texts_with_why=0,
+-             stacks=stacks, loaded=loaded, sample_content=None, whys=whys, strings=strings)
++             stacks=stacks, loaded=loaded, sample_content=None, whys=whys, strings=strings, words=set(), family_words=0,
++             row_words=0, moved={}, later=None)
+     for layout in aq.LAYOUTS:
+         R["fixed_first"][layout] = aq.fixed_part(loaded, layout)
+     cut_at = {what: last for what, (last, _) in cuts.items()}
+@@ -208,6 +211,9 @@ def walked(cuts):
+             for row in out["stack-lines"]:
+                 R["handed_lines"].setdefault((row["table"], row["key"]), []).append(place)
+             R["closes_handed"] += [(int(c["table"]), int(c["key"]), c["way"], int(c["close_position_on_tape"])) for c in out["stack-closes"]]
++            for layer in ("stack-calls", "stack-closes"):       # one real row of each, to be handed at a later tick (B-10)
++                if layer not in R["moved"] and out[layer]:
++                    R["moved"][layer] = (place, dict(out[layer][0]))
+             if content is None:
+                 continue
+             number, R["questions"] = R["questions"], R["questions"] + 1
+@@ -220,6 +226,19 @@ def walked(cuts):
+                 if place <= last:
+                     cut_text[what] = dict(position_on_tape=place, **texts)
+             strings_of(content, strings)
++            for line in content["lines"]:                       # every word a dipole or a member takes (A-2)
++                R["words"].add(line["dipole_at_the_origin"])
++                for name, v in line.items():
++                    if name.startswith("m__") and isinstance(v, str):
++                        R["words"].update(v.split("; ") if name == "m__other_kinds_at_this_print_side_and_bail_level" else [v])
++                    elif name.startswith("m__") and v is None:
++                        R["words"].add(None)
++            if '"none yet"' in texts["named"]:
++                R["words"].add("none yet")
++            R["family_words"] += sum(isinstance(v, str) for _, families in json.loads(texts["tables"])["lines"] for v in families)
++            R["row_words"] += texts["tables"].count('"=')
++            if R["later"] is None and len(R["moved"]) == 2 and number > 2000:
++                R["later"] = (tick, {layer: list(rows) for layer, rows in out.items()})
+             if number % 500 == 0:
+                 R["texts_with_why"] += sum(1 for t in texts.values() for w in whys if w in t)
+             R["closes_in"].append((place, [(c["table"], c["key"], c["way"], c["close_position_on_tape"]) for c in content["closes"]]))
+@@ -260,6 +279,7 @@ def test_q1_the_count(walked):
+ 
+ def test_q2_no_why(walked):
+     R = walked
++    assert len(R["loaded"]) == 86 and len(R["whys"]) >= 86, "there are not the 86 texts to look for"
+     for layout in aq.LAYOUTS:
+         assert not sum(1 for w in R["whys"] if w in R["fixed_first"][layout]), f"a why stands in the fixed part ({layout})"
+     hit = [i for i, w in enumerate(R["whys"]) if any(w in s for s in R["strings"])]
+@@ -309,6 +329,73 @@ def test_q6_the_two_ways(walked):
+          f"{ {k: len(v.encode()) for k, v in R['fixed_first'].items()} }")
+ 
+ 
++NOTES = (r"entry [A-Z]+-\d+", r"\b[SM]\d\b", r"[Ss]ession", r"[Cc]hoice \d", r"reviewer run", r"the page's")
++
++
++def no_entry(text: str) -> str:
++    """The check's own leaving out of an entry's id from a stored table's words."""
++    return re.sub(r" \(entry [^)]*\)", "", text)
++
++
++def test_a1_the_fixed_part_says_what_each_family_is(walked):
++    calls = {n: w for n, w, _ in FW.SF.CALL_OWN}
++    for layout in aq.LAYOUTS:
++        fixed = walked["fixed_first"][layout]
++        for name, words in FW.STR.WAYS_OUT:
++            assert f"{name}: {no_entry(words)}" in fixed, f"the way out {name} ({layout})"
++        for form in aq.FORMS:
++            assert f"{form}: {FW.SF._count_form_said(form)}" in fixed, f"the form {form} ({layout})"
++        for standing in aq.STANDINGS:
++            assert calls[FW.SF.STANDING_COLUMN[standing]] in fixed, f"the standing {standing} ({layout})"
++        for words in FW.SL.START_WORDS.values():
++            assert words in fixed
++        for member in MEMBERS:
++            if not any(member == p + f for p in aq.FAMILIES for f in aq.FORMS):
++                assert f"m__{member}" in fixed, f"the member {member} is not said ({layout})"
++        for family in aq.FAMILIES:
++            assert f"{family}<form>: " in fixed, f"the family {family} is not said ({layout})"
++        hits = [(p, fixed[max(0, m.start() - 40):m.end() + 40]) for p in NOTES for m in re.finditer(p, fixed)]
++        assert not hits, hits[:5]
++        for sentence in ("is recorded with its reason and not laid", "can be named only on a count that is with the trade",
++                         "A flip against is a list inside `out`", "1: more flips to buying; -1: to selling; 0: zero or empty",
++                         "NOT names:", "no words stand for it in the stored programs"):
++            assert sentence in fixed, (sentence, layout)
++    said(f"(A-1) both fixed parts hold the stored words of the ten ways out, the {len(aq.FORMS)} forms, the five standings, "
++         f"the kinds of start, every member and the five families; no entry id or page note")
++
++
++def test_a2_every_word_is_named(walked):
++    words = walked["words"]
++    assert {"at zero or empty", "with the trade", "against the trade"} <= words
++    for layout in aq.LAYOUTS:
++        fixed = walked["fixed_first"][layout]
++        missing = sorted(str(w) for w in words if w is not None and f"'{w}'" not in fixed and f'"{w}"' not in fixed)
++        assert not missing, (layout, missing)
++        assert "(with the trade, against the trade, or empty)" not in fixed
++        assert "no flip of that line at or above that tenth has been handed" in fixed
++    assert None not in words, "a member's empty is a word: none was null"
++    said(f"(A-2) over {walked['questions']} questions the dipole, the members and the none-yet values take {len(words)} words, "
++         f"each named in both fixed parts: {sorted(map(str, words))}")
++
++
++def test_b8_the_tables_way_is_shorter_and_loses_nothing(walked):
++    assert walked["family_words"] > 0 and walked["row_words"] > 0, (walked["family_words"], walked["row_words"])
++    assert not walked["two_ways"]
++    said(f"(B-8) over all the questions: {walked['family_words']} family values written as one word and {walked['row_words']} "
++         f"rows written as a word that names a row (held equal from both ways by Q-6)")
++
++
++def test_b10_a_row_handed_at_another_tick_stops(walked):
++    tick, out = walked["later"]
++    for layer, column in (("stack-calls", "tick_position_on_tape"), ("stack-closes", "close_position_on_tape")):
++        earlier, row = walked["moved"][layer]
++        assert earlier != tick.position and row[column] == earlier
++        broken = dict(out, **{layer: [*out[layer], row]})
++        with pytest.raises(st.StackStop, match=f"alignment error: a row of {layer} "):
++            aq.Questions(walked["loaded"], TRADE_DAY.isoformat()).tick(tick, broken)
++    said("(B-10) a real call row and a real close row, each handed at a later tick, stop the run")
++
++
+ def answer(entries) -> str:
+     return json.dumps(entries)
+ 
+@@ -316,7 +403,7 @@ def answer(entries) -> str:
+ def test_q9_the_answers_reader(walked):
+     content = walked["sample_content"]
+     assert content is not None
+-    n = len(walked["stacks"])
++    stacks = walked["loaded"]
+     lines = [[x["table"], x["key"]] for x in content["lines"]]
+     ten = list(FW.TEN)
+ 
+@@ -325,15 +412,28 @@ def test_q9_the_answers_reader(walked):
+ 
+     def verdicts(entries_or_text):
+         text = entries_or_text if isinstance(entries_or_text, str) else answer(entries_or_text)
+-        return aq.read_answer(content, text, n)
++        return aq.read_answer(content, text, stacks)
+ 
+     def take(line, out):
+         return dict(entry(line), action="take", out=out)
+ 
+     rest = [entry(x) for x in lines[1:]]
++    side = int(content["lines"][0]["side"])
++
++    def counts(with_it: bool):
++        for line in aq.LINES:
++            held = content["state"]["count"][line]
++            for form in aq.FORMS:
++                value = 0 if held == FW.NONE_YET else held["sign_after_the_last_call"][form]
++                if (value * side > 0) == with_it:
++                    yield ["turning", line, form, FW.OURS]
++    with_count, against_count = next(counts(True)), next(counts(False))
++    first_layer = next(s["layers"][0] for _, s in stacks if s["layers"])
++    member = next(c for c in rtf.LINE_COLUMNS if c.startswith("m__"))
+     for good in ([take(lines[0], [ten[0]])], [take(lines[0], [ten[1], ["flip against", "line20", "prints", 5]])],
+-                 [take(lines[0], [["turning", "line60", "every_flip", FW.OURS]])], [take(lines[0], ["print across"])],
+-                 [entry(lines[0])]):
++                 [take(lines[0], [with_count])], [take(lines[0], ["print across"])],
++                 [entry(lines[0])], [dict(entry(lines[0]), rests_on=["stack 0", "stack 85"])],
++                 [dict(entry(lines[0]), rests_on=[FW.layer_words(first_layer), member, "came_over_at_own_call", "call_line"])]):
+         got = verdicts(good + rest)
+         assert got["why_not"] is None and all(x["why_not"] is None for x in got["lines"]) and not got["not_asked"], got
+     faults = {
+@@ -345,7 +445,12 @@ def test_q9_the_answers_reader(walked):
+         "skip with out": [dict(entry(lines[0]), out=[ten[0]])],
+         "why of two lines": [dict(entry(lines[0]), why="one\ntwo")],
+         "empty rests_on": [dict(entry(lines[0]), rests_on=[])],
++        "turning on a count not with the trade": [take(lines[0], [against_count])],
++        "a stack that is not there": [dict(entry(lines[0]), rests_on=["stack 86"])],
+     }
++    for name in ("5", "1", "-1", "stacks", "lines", "calls", "state", "closes", "push", "brought", "member",
++                 "life_at_the_quote", "sign after the last call"):
++        faults[f"not a name: {name}"] = [dict(entry(lines[0]), rests_on=[name])]
+     for name, first in faults.items():
+         got = verdicts(first + rest)
+         assert got["lines"][0]["why_not"] and all(x["why_not"] is None for x in got["lines"][1:]), (name, got)
+@@ -358,5 +463,6 @@ def test_q9_the_answers_reader(walked):
+     for text in ("not json", "{}", "```json\n" + answer([entry(x) for x in lines]) + "\n```"):
+         got = verdicts(text)
+         assert got["why_not"] and all(x["why_not"] for x in got["lines"])
++    assert "count that is not with the trade" in verdicts([take(lines[0], [against_count])] + rest)["lines"][0]["why_not"]
+     said(f"(Q-9) on one real question of {len(lines)} lines: the answers are FORMS written by this check from the question's own "
+-         f"names (no market data, nothing laid): 5 readable forms and {len(faults) + 6} faults each said and none mended")
++         f"names (no market data, nothing laid): 7 readable forms and {len(faults) + 6} faults each said and none mended")
+diff --git a/tests/agent_program/test_agent_sample.py b/tests/agent_program/test_agent_sample.py
+index bfbd260..04d3fe2 100644
+--- a/tests/agent_program/test_agent_sample.py
++++ b/tests/agent_program/test_agent_sample.py
+@@ -98,12 +98,21 @@ def run_program(*args, env):
+ 
+ 
+ def test_q8_without_dry_it_stops_before_the_walk(tmp_path):
+-    env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_BASE_URL")}
++    env = {k: v for k, v in os.environ.items()
++           if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_BASE_URL", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_CUSTOM_HEADERS")}
+     env["PYTHONDONTWRITEBYTECODE"] = "1"
+     began = time.monotonic()
+     done = run_program(*arguments(tmp_path / "no-key", 1), env=env)
+     assert done.returncode != 0 and "nothing is sent" in done.stderr and "count proved" not in done.stdout
+     assert not (tmp_path / "no-key").exists()
++    for extra, said_ in (({"ANTHROPIC_API_KEY": ""}, "nothing is sent"),
++                         ({"ANTHROPIC_API_KEY": "a-word-by-the-check", "ANTHROPIC_AUTH_TOKEN": "a-word-by-the-check"},
++                          "ANTHROPIC_AUTH_TOKEN"),
++                         ({"ANTHROPIC_API_KEY": "a-word-by-the-check", "ANTHROPIC_CUSTOM_HEADERS": "a-word-by-the-check"},
++                          "ANTHROPIC_CUSTOM_HEADERS")):
++        done = run_program(*arguments(tmp_path / "refused", 1), env=dict(env, **extra))
++        assert done.returncode != 0 and said_ in done.stderr and "count proved" not in done.stdout, extra
++        assert not (tmp_path / "refused").exists()
+     env.update(ANTHROPIC_API_KEY="set-by-the-check-and-not-a-key", ANTHROPIC_BASE_URL="http://127.0.0.1:9")
+     done = run_program(*arguments(tmp_path / "base-url", 1), env=env)
+     assert done.returncode != 0 and "ANTHROPIC_BASE_URL" in done.stderr and "count proved" not in done.stdout
+@@ -140,3 +149,152 @@ def test_q8_the_request_the_client_and_the_prices(monkeypatch):
+     trader = REPO / "tools" / "decider" / "stack_trader.py"
+     assert hashlib.sha256(trader.read_bytes()).hexdigest() == "59adbf49deac0315be65722293f76c47141aab7d3488f19c1d6e8f114f500062"
+     said("(Q-8) the request's arguments for the three models, the client's arguments, the price table and the trader's sha256")
++
++
++# ====================================================================================================================
++# B-2 to B-5, B-7 and B-11 held by a stand-in that sends nothing: no client of the SDK is made and no socket is opened. What
++# the stand-in gives back are FORMS written by this check (a word, a token count of one), never market data.
++# ====================================================================================================================
++SENTINEL = "A-MESSAGE-TEXT-THAT-IS-NEVER-WRITTEN"
++
++
++class Usage:
++    def __init__(self, **held):
++        self.held = held
++
++    def to_dict(self):
++        return dict(self.held)
++
++
++class Refused(Exception):
++    status_code, type, request_id = 404, "not_found_error", "a-request-id-by-the-check"
++
++
++class Broke(Exception):
++    status_code, type = 200, "overloaded_error"
++
++
++class Stream:
++    def __init__(self, mode):
++        self.mode, self.request_id = mode, f"a-request-id-by-the-check-{mode}"
++
++    def __enter__(self):
++        return self
++
++    def __exit__(self, *a):
++        return False
++
++    @property
++    def text_stream(self):
++        yield "["
++        if self.mode == "broke":
++            raise Broke(SENTINEL)
++
++    @property
++    def current_message_snapshot(self):
++        return type("Snapshot", (), {"usage": Usage(input_tokens=1, output_tokens=1)})()
++
++    def get_final_message(self):
++        refusal = self.mode == "refusal"
++        return type("Message", (), dict(stop_reason="refusal" if refusal else "end_turn", model="a-model-the-message-names",
++                                        stop_details={"category": "a-word-by-the-check"} if refusal else None,
++                                        content=[type("Block", (), {"type": "text", "text": "not json"})()],
++                                        usage=Usage(input_tokens=1, output_tokens=1)))()
++
++
++class Client:
++    """The stand-in: each model's requests answer in the order its script says; None is a failure before the stream."""
++
++    def __init__(self, scripts):
++        self.scripts, self.messages = {m: list(v) for m, v in scripts.items()}, self
++
++    def stream(self, **kw):
++        mode = self.scripts[kw["model"]].pop(0)
++        if mode is None:
++            raise Refused(SENTINEL)
++        return Stream(mode)
++
++
++def test_b2_b3_b4_b7_with_a_stand_in(dry, tmp_path):
++    out = dry[0]
++    texts = (out / "sample-tables.jsonl").read_text().splitlines()[:3]
++    three = [(aq.read(t, "tables")["tick"]["position_on_tape"], t) for t in texts]
++    loaded = st.load_stacks(STACKS)
++    client = Client({MODELS[0]: [None, "fine", "fine"], MODELS[1]: ["fine", "broke", "fine"], MODELS[2]: ["refusal", None, "fine"]})
++    with (tmp_path / "records.jsonl").open("x") as sink:
++        records, stopped = sample.send(client, list(MODELS), three, "FIXED", "tables", loaded, "low", 64000, 25.0, sink)
++    by = {m: [r for r in records if r["model"] == m] for m in MODELS}
++    assert [len(by[m]) for m in MODELS] == [1, 3, 3], "a model stops at its first failed request and no later one"
++    assert len(stopped) == 1 and MODELS[0] in stopped[0] and by[MODELS[0]][0]["stopped_this_model"] == stopped[0]
++    first = by[MODELS[0]][0]
++    assert (first["kind"], first["status"], first["type"], first["request_id"]) == ("Refused", 404, "not_found_error",
++                                                                                   "a-request-id-by-the-check")
++    assert first["usage_seen"] is None and "charge_dollars" not in first
++    broke = by[MODELS[1]][1]
++    assert broke["failed"] and broke["usage_seen"] == dict(input_tokens=1, output_tokens=1) and broke["charge_dollars"] > 0
++    refusal = by[MODELS[2]][0]
++    assert refusal["stop_reason"] == "refusal" and refusal["stop_details"] == {"category": "a-word-by-the-check"}
++    assert refusal["answering_model"] == "a-model-the-message-names" and refusal["request_id"] and not refusal["readable"]
++    assert SENTINEL not in (tmp_path / "records.jsonl").read_text()
++    summary = sample.model_summary(MODELS[1], by[MODELS[1]], 100, 1000, 10, 500)
++    assert abs(summary["charge_dollars"] - sum(r["charge_dollars"] for r in by[MODELS[1]])) < 1e-15
++    assert summary["failed_with_usage_seen"] == 1 and "not in the sum" in summary["note"]
++    day = summary["the_whole_trade_day"]
++    for name in ("tokens_per_byte_by_request", "output_tokens_by_answer"):
++        assert sorted(day[name]) == ["least", "middle", "most"]
++    assert summary["largest_question_of_the_trade_day_bytes"] == 500 and summary["largest_prompt_of_the_sample_tokens"] == 1
++    assert "one request after another" in day["how"] or "nothing was read" in day["how"]
++    said("(B-2, B-3, B-4, B-7) with a stand-in that sends nothing: a first failure stops its model alone; class, status and type "
++         "recorded and no message text; usage seen on a broken stream counted; answering model, request id and stop details kept")
++
++
++class Interrupted(BaseException):
++    pass
++
++
++def test_b5_the_header_is_written_before_the_first_request(dry, monkeypatch):
++    count = dry[3]
++    out, order = OUT / f"interrupted-{DAY}", []
++    assert not out.exists(), f"{out} holds an earlier run: a record is never written over"
++
++    class Stops:
++        messages = property(lambda self: self)
++
++        def stream(self, **kw):
++            order.append("send")
++            raise Interrupted
++
++    class Walk(sample.Walker):
++        def __init__(self, *a):
++            order.append("walk")
++            super().__init__(*a)
++
++    def refused(*a, **k):
++        raise AssertionError("a client of the SDK or a socket was made")
++
++    monkeypatch.setattr(anthropic, "Anthropic", refused)
++    monkeypatch.setattr(socket, "socket", refused)
++    monkeypatch.setattr(socket, "create_connection", refused)
++    monkeypatch.setattr(sample, "make_client", lambda: order.append("client") or Stops())
++    monkeypatch.setattr(sample, "Walker", Walk)
++    monkeypatch.setenv("ANTHROPIC_API_KEY", "a-word-set-by-the-check")
++    for name in ("ANTHROPIC_BASE_URL", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_CUSTOM_HEADERS"):
++        monkeypatch.delenv(name, raising=False)
++    with pytest.raises(Interrupted):
++        sample.main(arguments(out, count, "--layout", "tables"))
++    assert order == ["client", "walk", "send"], order
++    header = json.loads((out / "header.json").read_text())
++    assert header["state"].startswith("written before the first request") and header["questions"] == QUESTIONS[DAY]
++    assert (out / "records.jsonl").read_text() == ""
++    said("(B-5) the client is made before the walk and the header stands before the first request (a stand-in raised there)")
++
++
++def test_b11_the_walk_is_held_to_the_count_it_proved(dry):
++    out, header, whole, count = dry
++    ticks, outside = header["ticks"], header["rows_outside"]
++    sample.proved(ticks, outside, ticks + outside, count)
++    for wrong in ((ticks - 1, outside, ticks + outside, count), (ticks, outside, ticks + outside + 1, count),
++                  (ticks, outside, ticks + outside, count + 1)):
++        with pytest.raises(sample.Stop):
++            sample.proved(*wrong)
++    said(f"(B-11) {ticks} ticks and {outside} rows outside, the count proved; one more or less stops")
+diff --git a/tools/decider/agent_question.py b/tools/decider/agent_question.py
+index 3f636c1..34ab61a 100644
+--- a/tools/decider/agent_question.py
++++ b/tools/decider/agent_question.py
+@@ -15,9 +15,11 @@ from __future__ import annotations
+ 
+ import hashlib
+ import json
++import re
+ 
+-from root.fitting_walk import (FLIP_AGAINST, HIS, KIND_WORDS, NONE_YET, OURS, PRINT_ACROSS, READINGS, SF, TEN, TURNING,
+-                               layer_words, spec, why_not_said, words_of)
++from root.fitting_walk import (A_TRADE, FC, FLIP_AGAINST, HIS, KIND_WORDS, LEAVING, NONE_YET, NOT_HERE, OURS, PRINT_ACROSS,
++                               READINGS, SF, SL, STR, TEN, TURNING, layer_words, layers_words, part_words, spec, why_not_said,
++                               words_of)
+ from root_real_time.door import MEMBERS
+ from root_real_time.forms import COUNT_COLUMNS
+ from tools.decider import real_time_feed as rtf
+@@ -31,6 +33,7 @@ NOT_HANDED = "not handed"
+ NEVER_BEGUN = "the line was never seen to begin"
+ SIGN, KEPT, EMPTY_CELL = "sign_after_the_last_call", "last_side_kept_through_zero", "last_cell_was_empty"
+ OF_THE_LINE = ("kind", "side", "origin_position_on_tape", "origin_own_quote_steps", "origin_other_quote_steps")
++STATE_PIECES = ("count", "last_flip_to", "last_flip_at_or_above", "came_over_at_own_call", SIGN, KEPT, EMPTY_CELL)
+ 
+ FAMILIES = tuple(m[:-len("every_flip")] for m in MEMBERS
+                  if m.endswith("every_flip") and all(m[:-len("every_flip")] + f in MEMBERS for f in FORMS))
+@@ -40,7 +43,9 @@ _IN_A_FAMILY = {f"m__{p}{f}" for p in FAMILIES for f in FORMS}
+ LINE_OTHER = tuple(c for c in rtf.LINE_COLUMNS if c not in _IN_A_FAMILY)
+ CALL_STANDINGS = tuple(f"standing__{s}" for s in STANDINGS)
+ CALL_FIELDS = tuple(c for c in rtf.CALL_COLUMNS if c not in CALL_STANDINGS and c not in COUNT_COLUMNS)
+-LAYER_KINDS = ("count", "dipole", "push", "brought", "member", "last flip at or above", "came over")
++TEMPLATE_LAYERS = (("dipole",), ("push", "<line>", "<standing>", "<tenth>"), ("brought", "<line>", "<what began it>"),
++                   ("member", "<name>", "<value>"),
++                   ("last flip at or above", "<line>", "<standing>", "<tenth>", "<with or against or none yet>"), ("came over",))
+ 
+ 
+ def dumps(v) -> str:
+@@ -117,8 +122,10 @@ class Questions:
+         lines = []
+         for layer, row in rtf.laid(out):
+             if layer == "stack-calls":
++                st.Trader.aligned("stack-calls", "tick_position_on_tape", row, tick.position)
+                 self.call(_row(row, rtf.CALL_COLUMNS))
+             elif layer == "stack-closes":
++                st.Trader.aligned("stack-closes", "close_position_on_tape", row, tick.position)
+                 self.pending.append(_row(row, rtf.CLOSE_COLUMNS))
+             elif layer == "stack-lines":
+                 lines.append(_row(row, rtf.LINE_COLUMNS))
+@@ -213,12 +220,28 @@ def _bits(v) -> list:
+ 
+ def _pack(content: dict) -> dict:
+     t, c, state = content["tick"], content["calls"], content["state"]
+-    lines = [[[x[n] for n in LINE_OTHER], [[x[f"m__{p}{f}"] for f in FORMS] for p in FAMILIES]] for x in content["lines"]]
++    def family(x, p):
++        values = [x[f"m__{p}{f}"] for f in FORMS]
++        return NOT_HERE if all(v == NOT_HERE for v in values) else values
++
++    lines = [[[x[n] for n in LINE_OTHER], [family(x, p) for p in FAMILIES]] for x in content["lines"]]
++    seen = {}                                             # a call row's writing: the word that names where it first stands
++
++    def row(x, name):
++        if isinstance(x, str):
++            return x
++        packed = _pack_call(x)
++        text = dumps(packed)
++        if text in seen:
++            return seen[text]
++        seen[text] = "=" + name
++        return packed
++
+     calls = dict(
+-        at_this_tick=[_pack_call(x) for x in c["at_this_tick"]],
+-        own_calls=[[x["line"], _pack_call(x["call"])] for x in c["own_calls"]],
+-        last_call=[[_pack_call(c["last_call"][line][str(w)]) for w in WAYS] for line in LINES],
+-        last_flip=[[_pack_call(c["last_flip"][line][str(w)]) for w in WAYS] for line in LINES])
++        at_this_tick=[row(x, f"at_this_tick {i}") for i, x in enumerate(c["at_this_tick"])],
++        own_calls=[[x["line"], row(x["call"], f"own_calls {i}")] for i, x in enumerate(c["own_calls"])],
++        last_call=[[row(c["last_call"][line][str(w)], f"last_call {line} {w}") for w in WAYS] for line in LINES],
++        last_flip=[[row(c["last_flip"][line][str(w)], f"last_flip {line} {w}") for w in WAYS] for line in LINES])
+     count = [NONE_YET if state["count"][line] == NONE_YET else
+              [[state["count"][line][SIGN][f] for f in FORMS], [state["count"][line][KEPT][f] for f in FORMS],
+               _bits(state["count"][line][EMPTY_CELL][f] for f in FORMS)] for line in LINES]
+@@ -244,13 +267,25 @@ def _unpack(w: dict) -> dict:
+     for other, families in w["lines"]:
+         got = dict(zip(LINE_OTHER, other))
+         for p, values in zip(FAMILIES, families):
++            values = [values] * len(FORMS) if isinstance(values, str) else values
+             got.update((f"m__{p}{f}", v) for f, v in zip(FORMS, values))
+         lines.append({c: got[c] for c in rtf.LINE_COLUMNS})
+     c, s = w["calls"], w["state"]
+-    held = lambda v: {line: {str(way): _unpack_call(x) for way, x in zip(WAYS, v[i])} for i, line in enumerate(LINES)}
+-    calls = dict(at_this_tick=[_unpack_call(x) for x in c["at_this_tick"]],
+-                 own_calls=[dict(line=k, call=_unpack_call(x)) for k, x in c["own_calls"]],
+-                 last_call=held(c["last_call"]), last_flip=held(c["last_flip"]))
++    rows = {}
++
++    def row(x, name):
++        if isinstance(x, str):
++            return dict(rows[x[1:]]) if x.startswith("=") else x
++        rows[name] = _unpack_call(x)
++        return rows[name]
++
++    at_this_tick = [row(x, f"at_this_tick {i}") for i, x in enumerate(c["at_this_tick"])]
++    own_calls = [dict(line=k, call=row(x, f"own_calls {i}")) for i, (k, x) in enumerate(c["own_calls"])]
++    held = lambda v, part: {line: {str(way): row(x, f"{part} {line} {way}") for way, x in zip(WAYS, v[i])}
++                            for i, line in enumerate(LINES)}
++    last_call = held(c["last_call"], "last_call")
++    calls = dict(at_this_tick=at_this_tick, own_calls=own_calls, last_call=last_call,
++                 last_flip=held(c["last_flip"], "last_flip"))
+     count = {line: v if v == NONE_YET else {SIGN: dict(zip(FORMS, v[0])), KEPT: dict(zip(FORMS, v[1])),
+                                             EMPTY_CELL: {f: bool(b) for f, b in zip(FORMS, v[2])}}
+              for line, v in zip(LINES, s["count"])}
+@@ -289,6 +324,172 @@ def read(text: str, layout: str) -> dict:
+     return held if layout == "named" else _unpack(held)
+ 
+ 
++# ====================================================================================================================
++# what each family is, in the stored programs' own words
++# ====================================================================================================================
++# Where a stored program holds the words in a table or a function, its output is used. Where they stand only in a comment, a
++# docstring or inside a function, they are written here WORD FOR WORD with the file and the lines beside them. Left out of a
++# sentence, and only this: an entry's id or a page note; a clause on something known only afterwards or on a member that is not
++# handed; a sentence that says how a way out, a form, a member or a stack did.
++NO_WORDS = "no words stand for it in the stored programs"
++_CALL = {n: w for n, w, _ in SF.CALL_OWN}
++_START = {n: w for n, w, _ in SF.START_COLUMNS}
++_JOIN = {n: w for n, w, _ in STR.OWN}
++_LOWS = {n: w for n, w, _ in SL.COLUMNS}
++_THE_FORM = "<the form>"
++
++
++def _no_entry(text: str) -> str:
++    return re.sub(r" \(entry [A-Z]+-\d+\)", "", text)
++
++
++# root/swing_trades.py lines 13-14
++TURNED_OVER = ("Everything is said for a BUY AT A LOW; a SELL AT A HIGH is the same trade turned over (for it low, below, above, "
++               "higher, bid, buyers mean high, above, below, lower, ask, sellers; the two lines' signs are turned with it).")
++# root/swing_trades.py lines 18-20
++TWO_LINES = ("THE TWO LINES AT A TICK are the columns `exhaustion_20s` and `dipole_60s` of the daily files' `calc-research_columns`, "
++             "the very columns a decider is handed: WITH a buy above zero, AGAINST it below zero, neither at zero or empty.")
++# root/swing_trades.py lines 23-26 (line 22's note of the lows table and line 24's clause on the lows the line stands for are left out)
++ONE_LINE = ("ONE LINE is one kind of start, one start print, one side and one bail level's price. ITS ORIGIN is the last row of the "
++            "start print's own exchange event. Where a print of that event, after the start print, is below the bail level, the "
++            "line is kept and says so: no way out is read on it.")
++# root/swing_trades.py lines 45-47
++THE_GUARD = ("THE GUARD begins at the bail level. The trade keeps its highest print (from the start print on) and, since that "
++             "highest print, its lowest print below it (the dip). At a print above the highest print: where there was a dip and its "
++             "lowest print is above the guard, that lowest print becomes the guard; then the print becomes the highest print and "
++             "the dip is empty.")
++# root/fitting_walk.py lines 27-29 (the clause on the stored columns and the check is left out)
++TWO_READINGS = ("THE COUNT'S SIDE HAS TWO READINGS, both laid: OURS (the count stands above zero; it turns at the first call after "
++                "which it is no longer above zero) and THE ARCHITECT'S (the count's last side, kept through zero; it turns only "
++                "when the count stands on the other side).")
++# root/fitting_walk.py line 327
++NOT_WITH_WORDS = "where the count turning is a part, a line whose count is not with the trade cannot be read."
++# root/swing_fitting.py lines 19-22 (the notes of steps 2 and 3 are left out)
++CALLS_AND_FLIPS = ("THE CALLS: every hump of the stored 20-second line and of the stored 60-second line, at its first read. A call "
++                   "before which the line stood on the other side since it was last on this side is A FLIP.")
++# root/swing_fitting.py lines 118-121
++HOLD_WORDS = dict(H1="H1 (a print above every print of the trade before it, at whose tick both lines are against the trade)",
++                  H2="H2 (a print below the trade's highest print, that highest above the bail level, the 20-second line with the "
++                     "trade, price back half or less: highest less print at most print less bail level; EVERY such print, one at "
++                     "the price of the print before too)")
++# root/look_ahead.py lines 13-27 (the note of his allowing the 300-second span is left out)
++THE_LOOK_AHEAD = (
++    "THE READINGS, each its own, each +1 (leans up), -1 (leans down) or 0 (no reading: equal, zero or empty): THE BOOK, read at the "
++    "settled quote only (the last row of an exchange event: the book after the whole event): size_at_the_best_quote: the size at "
++    "the best bid against the size at the best ask. size_of_the_best_K_levels, K = 2, 3, 5, 10: the size of the K best price levels "
++    "of the bids against the asks (all of a side's levels where it has fewer); no weighting, no mid price. size_of_the_whole_book: "
++    "every level of each side. The levels are walked from the stored rows themselves (what each tick did to the line it touched) "
++    "and checked on EVERY row against the row's own stored totals, level count, best price and best size. THE LINES, read at every "
++    "read of the line (a trade received, or the moment trades leave its span): line_20s_side, line_60s_side: the stored exhaustion "
++    "(20 seconds) and dipole (60 seconds) lines: above or below zero. flow_300s_side: THE FLOW OVER 300 SECONDS, under its own "
++    "name: the same figure made by the same two functions (`crypto_ng.tick.reads`, `crypto_ng.tick.line`) with a span of 300 "
++    "seconds (it is not the dipole and not the exhaustion). ..._turn: which way the line last moved (it rose: up; it fell: down), "
++    "of any size: NO TURN AMOUNT IS SET (the stored program's turn amount was tuned on crypto and is not used).")
++# root/fitting_walk.py lines 585-587 (the sentence on members with only a third or a tenth is left out)
++THE_MEMBERS_SAID = ("EVERY MEMBER OF THE TWO TABLES KNOWN AT THE ORIGIN, LAID BY ITS WORDS OR ITS SIGN: its group on every line (a "
++                    "line of the table that does not hold the member: NOT_HERE).")
++FOUR_WORDS = ("none yet", "against the trade", "with the trade and still standing", "with the trade and gone")  # fitting_counts.py 178-181
++FIRST_SECOND = ("in the first second after 18:00", "after it")                                                # fitting_counts.py 222
++AT_QUOTE = ("no life at the quote", "life at the quote")                                                      # fitting_counts.py 210
++CAME_FROM = ("the other side", "zero or empty", "the first read")                              # swing_fitting.py 221
++
++# EVERY WORD A DIPOLE, A MEMBER OR A "none yet" VALUE CAN BE, from the stored programs' own tables where they hold them
++WORDS = tuple(dict.fromkeys((
++    *FC.SIGN_WORDS, FC.EMPTY, NOT_HERE, NONE_YET, *STR.STANDS.values(), *SF.WITH.values(), *SF.TO.values(), *SF.LOW_IS,
++    *SF.HOLD_STATES, *SF.EXTREME, SF.BACK_OF[0], SF.BACK_OF[1], FC.BACK_OF_NOT_CLOSED, SF.BACK_OF[4], *SL.LEVEL_WORDS, SL.NO_LOW,
++    SL.NO_LOW_OPENING, *STR.KINDS.values(), A_TRADE, LEAVING, *FOUR_WORDS, *FIRST_SECOND, *AT_QUOTE, "true", "false", *CAME_FROM)))
++
++
++def _member_words() -> dict:
++    """{member outside the five families: its words}, every one from a stored table or written word for word."""
++    got = {}
++    for m in MEMBERS:
++        if m in _IN_A_FAMILY_NAMES:
++            continue
++        if m.startswith(("origin_size_", "origin_line_", "origin_flow_")):
++            reading = m[len("origin_"):]                     # said once for every reading, the name in its place
++            got[m] = _no_entry(_START[m].replace(f"`{reading}`", "`<reading>`"))    # swing_fitting.py 157-159
++        elif m in _CALL:
++            got[m] = _CALL[m]
++        elif m in _JOIN:
++            got[m] = _JOIN[m]
++        elif m in _START:
++            got[m] = _START[m]
++    for line in LINES:                                       # fitting_counts.py 182
++        got[f"{line}_last_call_in_four_words"] = f"the last call of <line> at the origin, in four words: " + "; ".join(repr(w) for w in FOUR_WORDS)
++    got["life_at_the_quote"] = ("whether the own-side quote stood at or above the bail level at the origin (the quote bail's own word): "
++                                + "; ".join(repr(w) for w in AT_QUOTE))                                    # fitting_counts.py 212
++    got["the_first_second_after_the_open"] = ("the lines whose origin lies in the first second after 18:00 are laid apart: "
++                                              + "; ".join(repr(w) for w in FIRST_SECOND))                   # fitting_counts.py 222
++    for tail in ("own_quote_steps_from_bail_2", "other_quote_steps_from_bail_2"):
++        got[f"back_of_{tail}"] = (f"on a line of kind 'back': `back_in_{tail}` of the start at the low it is the way back in of: "
++                                  + _START[f"back_in_{tail}"])                                              # fitting_counts.py 229
++    got["back_of_is_at_the_origin"] = ("`back_of_is` in words known at the back start's origin: 'it had not closed' and 'it never "
++                                       "closed' are one word, " + repr(FC.BACK_OF_NOT_CLOSED) + ". The words: "   # fitting_counts.py 232-233
++                                       + "; ".join(repr(w) for w in (SF.BACK_OF[0], SF.BACK_OF[1], FC.BACK_OF_NOT_CLOSED, SF.BACK_OF[4])))
++    got["contract_figure_with_less_against"] = "the contract figure at the call, the call's way counted up"    # fitting_counts.py 269
++    got["low_level_at_the_event_end"] += ". " + _LOWS["level_at_the_event_end"].replace(" (`print_stood`)", "")
++    for m in MEMBERS:
++        if m not in _IN_A_FAMILY_NAMES and m not in got:
++            got[m] = NO_WORDS
++    return got
++
++
++_IN_A_FAMILY_NAMES = frozenset(f"{p}{f}" for p in FAMILIES for f in FORMS)
++
++
++def meanings() -> list:
++    """The paragraphs of the fixed part that say what each family is: a function of the stored programs alone."""
++    call_bail = _CALL["low_price"].split("; empty: ")[0]
++    kinds = []
++    for prefix, start, under in SL.SETS:
++        kinds.append(f"{STR.KINDS[prefix]}: {SL.START_WORDS[start]} | {under}")
++    standings = []
++    for s in STANDINGS:
++        column = dict(SF.FIGURES).get(s)
++        said = [_CALL[column]] if column else []
++        standings.append(f"the standing `{s}`: " + ". ".join(said + [_CALL[SF.STANDING_COLUMN[s]]]))
++    forms = "; ".join(f"{f}: {SF._count_form_said(f)}" for f in FORMS)
++    the_form = lambda text: text.replace(SF._count_form_said(SF.EVERY), _THE_FORM)
++    families = [
++        "origin_line20_flips_with_less_against_<form>: " + the_form(_START[f"origin_line20_flips_with_less_against_{SF.EVERY}"]),
++        "origin_line60_flips_with_less_against_<form>: " + the_form(_START[f"origin_line60_flips_with_less_against_{SF.EVERY}"]),
++        "flips_buying_less_selling_<form>: " + the_form(_CALL[f"flips_buying_less_selling_{SF.EVERY}"]),
++        # fitting_counts.py 256
++        "count_with_less_against_<form>: the count of flips of the call's own line at the call, form `<form>`, the call's way counted up",
++        # fitting_counts.py 265-266 (the clause on the column that is not handed is left out)
++        "count_at_the_origin_with_less_against_<form>: the count of flips of the call's own line AT THE CALL'S ORIGIN, form `<form>`, "
++        "the call's way counted up (the count turning is read from this one)"]
++    grouped = {}
++    for name, text in _member_words().items():
++        grouped.setdefault(text, []).append("m__" + name)
++    members = [", ".join(names) + ": " + text for text, names in grouped.items()]
++    return [
++        "THE TEN WAYS OUT, each by its name: " + "; ".join(f"{name}: {_no_entry(words)}" for name, words in STR.WAYS_OUT) + ".",
++        THE_GUARD,
++        TURNED_OVER,
++        "THE BAIL LEVEL: " + _JOIN["bail_level_price"] + ". For a call: " + call_bail + ".",
++        "THE OTHER PARTS OF A WAY OUT: " + "; ".join((part_words(TURNING), part_words((FLIP_AGAINST, "<line>", "<standing>", "<tenth>")),
++                                                     part_words(PRINT_ACROSS))) + ".",
++        TWO_READINGS + " " + f"'{OURS}' is OURS, '{HIS}' is THE ARCHITECT'S. THE COUNT'S SIGN: 1: more flips to buying; -1: to "
++        "selling; 0: zero or empty.",
++        "THE KINDS OF LINE, each in the stored programs' words: " + "; ".join(kinds) + ". " + ONE_LINE + " " + CALLS_AND_FLIPS
++        + " " + _CALL["line"] + ". " + _CALL["is_a_flip"] + ".",
++        TWO_LINES,
++        "THE FIVE STANDINGS: " + " | ".join(standings),
++        f"THE {len(FORMS)} FORMS OF THE COUNT: " + forms + ".",
++        "THE FIVE FAMILIES OF MEMBERS: " + " | ".join(families),
++        THE_MEMBERS_SAID + " A numeric member is handed as its sign: " + ", ".join(repr(w) for w in FC.SIGN_WORDS) + ".",
++        "THE LAST CALL: " + _START["line20_last_call_line"].split(": its `call_line`")[0].replace(SF.LINES["line20"], "<line>") + ".",
++        "THE COLUMNS OF A CALL the members copy: " + "; ".join(f"{n}: {_CALL[n]}" for n in ("began_by", "came_from", "is_a_flip", "seen_at_its_tick")) + ".",
++        THE_LOOK_AHEAD,
++        "THE HOLD STATES: " + HOLD_WORDS["H1"] + "; " + HOLD_WORDS["H2"] + "; 'the ride exit's state': " + NO_WORDS
++        + "; 'none of them': " + NO_WORDS + ".",
++        "THE MEMBERS, by column name, several with the same words said once: " + " | ".join(members),
++        "THE WORDS A VALUE CAN BE: " + ", ".join(f"'{w}'" for w in WORDS) + " (several kinds of start are written joined by '; ').",
++    ]
++
++
+ # ====================================================================================================================
+ # the fixed part
+ # ====================================================================================================================
+@@ -304,30 +505,40 @@ def fixed_part(stacks: list, layout: str) -> str:
+         "WHAT YOU ARE ASKED. A question is put to you at a tick at which one line or more begins (a line: a start of a trade to take "
+         "or not; its side is the line's own). For each line, say take or skip, and, where you take it, which way out. Everything in "
+         "the question was known at its tick; nothing later is in it and nothing later is known to you. A line you take is laid at its "
+-        "origin at the quote, in both readings (own; across), and closed by its way out. Gross: no fee, no fill, no slippage, no mid "
+-        "price.",
++        "origin at the quote, in both readings (own; across), and closed by its way out. A take on a line that is apart, closed at "
++        "the origin for the way out you name, or with a quote missing at the origin, is recorded with its reason and not laid; for "
++        "an apart line nothing is read at the origin and no close comes. Gross: no fee, no fill, no slippage, no mid price.",
+         "FRAMES. The stacks are the base, options never answers. Every piece apart too: a piece may be used alone or joined into a "
+         "new stack. Gross. Nothing known later. \"no possible layer or strategy gets dropped. Everything should be available and the "
+         "agents decide which to chose\". No fixed count of ticks, trades or seconds is a start, a hold or an exit.",
+         "THE ANSWER. Answer with ONE JSON LIST and no other text. " + ANSWER_FORM,
+-        '`out` (only with take) is a way out IN THE WALK\'S OWN FORM, the form a stack\'s way out has: one or more of the ten (by name), '
++        '`out` (only with take) is a LIST, a way out IN THE WALK\'S OWN FORM, the form a stack\'s way out has: one or more of the ten (by name), '
+         f'["turning", line, form, reading] (the count turning, with the count it turns on; reading is "{OURS}" or "{HIS}"), '
+         f'["{FLIP_AGAINST}", line, standing, tenth] (the next flip of the line at or above the tenth in the standing, against the trade), '
+-        f'or "{PRINT_ACROSS}". At most one of the ten. So an answer is a stack of one line. With skip there is no `out`. '
+-        "`rests_on` names the pieces or base stacks you rested on, one at least: a stack as its number (an integer), a piece by its "
+-        "name (a string) as it stands in this text or in the question. `why` is one line. An answer that cannot be read is kept as it "
+-        "came and the line counts as not answered; it is never mended.",
++        f'or "{PRINT_ACROSS}". At most one of the ten. So an answer is a stack of one line. With skip there is no `out`. A flip '
++        'against is a list inside `out`. The form, with placeholders: "out": ["<one of the ten>", ["turning", "<line>", "<form>", '
++        '"<reading>"], ["flip against", "<line>", "<standing>", <tenth>]]. `turning` can be named only on a count that is with the '
++        "trade at this line in the reading named (" + NOT_WITH_WORDS + "); a take that names another is not laid. "
++        "`rests_on` names the pieces or base stacks you rested on, one at least, and holds NOTHING BUT THESE: a stack by its number "
++        'as an integer (or "stack N" as a string, the same thing); a member or any other column of a line\'s row by its column name '
++        "(m__<name> for a member); a column of a call's row by its name; a line (line20, line60), a form, a standing or a way out by "
++        "its name; a piece of the state by its name (" + ", ".join(STATE_PIECES) + "); a layer by its own words as they stand in "
++        "this text. NOT names: a number-like key (a way, a tenth), a container word (stacks, lines, calls, state, closes), a word "
++        "that stands only inside another word. `why` is one line. An answer that cannot be read is kept as it came and the line "
++        "counts as not answered; it is never mended.",
+         "THE QUESTION'S PARTS. tick: its place on the tape, its received time, the trade day. lines: each line that begins at the "
+         "tick, every column of its row. calls: every call handed at this tick; for each line of table 1 its own call's row; the last "
+         "call and the last flip of each of the two lines and each way (1 and -1). state: the count of each line in every form, the "
+         "last flip to each way, the last flip at or above every standing and tenth, and for each line of table 1 whether the count came "
+         "over at its own call. stacks: for each line, the base stacks that name its kind as a start, read on it. closes: the closes of "
+         "earlier lines handed since the question before, each once.",
+-        "A VALUE. null is an empty cell. \"none yet\": no call or flip has been handed. \"not on this table\": the line's table does "
+-        "not hold the member. \"not handed\": the line's own call was not handed.",
++        "A VALUE. null is an empty cell and stands only where a null is written. \"none yet\": no flip of that line at or above that "
++        "tenth has been handed (and, for a line with no call yet, that no call has been handed; in last_flip and last_flip_to, no "
++        "flip of that line to that way). A member's empty is a word: 'empty', 'no reading', 'at zero or empty' or 'not on this "
++        "table' (the line's table does not hold the member). \"not handed\": the line's own call was not handed.",
+         "A LINE'S ROW. table 0: the starts' lines; table 1: the calls' lines. kind: the kind of line. side: 1 a buy, -1 a sell. apart: "
+         "no start under a way out that holds one of the ten; apart_free: no start under a way out that holds none of them. "
+-        "dipole_at_the_origin: the 60-second dipole read beside the trade's side (with the trade, against the trade, or empty). origin_own_quote_steps and origin_other_quote_steps: in "
++        "dipole_at_the_origin: the 60-second dipole read beside the trade's side ('with the trade', 'against the trade' or 'at zero or empty'). origin_own_quote_steps and origin_other_quote_steps: in "
+         "whole price steps, signed by the side (side 1: the best bid and the best ask; side -1: minus the best ask and minus the best "
+         "bid). at_the_origin__<way>: a word where that one of the ten already stands closed at the origin; only bq and x3q can hold a "
+         "word at the origin, and an empty cell of the other eight says nothing about a later close. m__<name>: the member <name> of "
+@@ -335,16 +546,13 @@ def fixed_part(stacks: list, layout: str) -> str:
+         "THE KINDS OF LINE: " + "; ".join(KIND_WORDS) + ".",
+         "THE TWO LINES: line20 is the exhaustion line (the last 20 seconds), line60 the dipole line (the last 60 seconds). THE "
+         "STANDINGS (five): " + ", ".join(STANDINGS) + ". THE TENTHS: " + ", ".join(str(t) for t in TENTHS) + ".",
++        "THE PIECES OF THE STATE, by name: " + ", ".join(STATE_PIECES) + ".",
+         f"THE COUNT: flips buying less selling, in {len(FORMS)} forms, listed here: " + ", ".join(FORMS) + ". A count is read as: "
+         + " or ".join(f"'{r}'" for r in READINGS) + ". A layer on a count reads: the count is with the trade (line, `form`, read as: reading). "
+         "`turning` closes a trade at the first call of the count's line after the origin at which the count has turned.",
+         "THE MEMBERS THAT RUN OVER EVERY FORM are five families, each <prefix><form>: " + ", ".join(FAMILIES) + ".",
+-        "THE LAYERS OF A STACK, in the walk's own words: " + "; ".join(
+-            layer_words(layer) for layer in (("dipole",), ("push", "<line>", "<standing>", "<tenth>"),
+-                                             ("brought", "<line>", "<what began it>"), ("member", "<name>", "<value>"),
+-                                             ("last flip at or above", "<line>", "<standing>", "<tenth>", "<with or against or none yet>"),
+-                                             ("came over",))) + ".",
+-        "THE TEN WAYS OUT, each by its name: " + ", ".join(TEN) + ".",
++        "THE LAYERS OF A STACK, in the walk's own words: " + "; ".join(layer_words(layer) for layer in TEMPLATE_LAYERS) + ".",
++        *meanings(),
+         "THE BASE STACKS. Each stands by its number and its own words (starts | layers, the count first | way out). All of them were "
+         "fitted on trade days that include the one asked. `passes` is the stack's layers read on the line, not \"the stack traded "
+         "it\". The readings of a stack on a line stand in the order of the layers in its words, the count first. `apart`, "
+@@ -364,8 +572,11 @@ def fixed_part(stacks: list, layout: str) -> str:
+             "standings; counts, in the order of the forms.",
+             "calls: at_this_tick [call rows]; own_calls [[line, call row or \"not handed\"]]; last_call and last_flip: for line20 then "
+             "line60, [the row of way 1, the row of way -1].",
+-            "state: count: for line20 then line60, [sign after the last call, last side kept through zero, last cell was empty], each in "
+-            "the order of the forms (or \"none yet\"). last_flip_to: for each line, [way 1, way -1], each the five standings and "
++            "A family row of a line that is \"not on this table\" for every one of its names is written as that one word. A call row "
++            "equal to a call row already written in the question is written as a short word that names it: \"=at_this_tick N\" or "
++            "\"=own_calls N\" (the N-th, from 0), \"=last_call line way\", \"=last_flip line way\".",
++            "state: count: for line20 then line60, [" + ", ".join((SIGN, KEPT, EMPTY_CELL)) + "], each in the order of the forms (or "
++            "\"none yet\"). last_flip_to: for each line, [way 1, way -1], each the five standings and "
+             "began_by. last_flip_at_or_above: for each line, for each standing, the tenths 1 to 9, each the way (1, -1) or \"none "
+             "yet\". came_over_at_own_call: [line, the call's line, one row of the forms read as '" + OURS + "', one row read as '"
+             + HIS + "'] (or [line, \"not handed\"]).",
+@@ -379,30 +590,25 @@ def fixed_part(stacks: list, layout: str) -> str:
+ # ====================================================================================================================
+ # the answer's reader
+ # ====================================================================================================================
+-_FIXED_NAMES = frozenset((*FORMS, *STANDINGS, *LINES, *TEN, *MEMBERS, *rtf.LINE_COLUMNS, *rtf.CALL_COLUMNS, *rtf.CLOSE_COLUMNS,
+-                          *KIND_WORDS, *READINGS, *LAYER_KINDS, TURNING, PRINT_ACROSS, FLIP_AGAINST, *FAMILIES, "stacks", "lines",
+-                          "calls", "state", "closes"))
++NAMED_BY_ITS_NAME = frozenset((*rtf.LINE_COLUMNS, *rtf.CALL_COLUMNS, *LINES, *FORMS, *STANDINGS, *TEN, TURNING, PRINT_ACROSS,
++                               FLIP_AGAINST, *STATE_PIECES))
++NOT_WITH_SAID = "`turning` names a count that is not with the trade on this line, in the reading named: the walk cannot read it"
+ ENTRY_KEYS = ("line", "action", "out", "rests_on", "why")
+ 
+ 
+-def names_of(content: dict) -> set:
+-    """Every name that stands in the question or its fixed part."""
+-    names = set(_FIXED_NAMES)
+-
+-    def keys(v):
+-        if isinstance(v, dict):
+-            names.update(v)
+-            for x in v.values():
+-                keys(x)
+-        elif isinstance(v, list):
+-            for x in v:
+-                keys(x)
+-
+-    keys(content)
+-    return names
++def names_of(stacks: list) -> frozenset:
++    """Every name `rests_on` may hold as a string, as the fixed part lists them."""
++    names = set(NAMED_BY_ITS_NAME)
++    names.update(f"stack {n}" for n in range(len(stacks)))
++    for _, s in stacks:
++        if s["count"]:
++            names.add(layers_words(dict(count=s["count"], layers=[])))
++        names.update(layer_words(layer) for layer in s["layers"])
++    names.update(layer_words(layer) for layer in TEMPLATE_LAYERS)
++    return frozenset(names)
+ 
+ 
+-def _why_not_entry(entry: dict, kind: str, names: set, n_stacks: int):
++def _why_not_entry(entry: dict, kind: str, side: int, state: dict, names: frozenset, n_stacks: int):
+     extra = [k for k in entry if k not in ENTRY_KEYS]
+     if extra:
+         return f"a key that is not of the form: {extra}"
+@@ -439,13 +645,24 @@ def _why_not_entry(entry: dict, kind: str, names: set, n_stacks: int):
+         said = why_not_said(spec((kind,), count=count, out=parts))
+     except TypeError:
+         return "a part of `out` cannot be read"
+-    return None if said is None else f"the walk refuses the way out: {said}"
+-
+-
+-def read_answer(content: dict, text: str, n_stacks: int) -> dict:
+-    """For each line asked, whether its entry can be read and why not. Nothing of the answer is changed."""
++    if said is not None:
++        return f"the walk refuses the way out: {said}"
++    if count is not None:
++        line, form, reading = count
++        held = state["count"][line]
++        value = 0 if held == NONE_YET else held[SIGN if reading == OURS else KEPT][form]
++        if value * side <= 0:
++            return NOT_WITH_SAID
++    return None
++
++
++def read_answer(content: dict, text: str, stacks: list) -> dict:
++    """For each line asked, whether its entry can be read and why not. `stacks` is `stack_trader.load_stacks`'s. Nothing of the
++    answer is changed."""
+     asked = [(x["table"], x["key"]) for x in content["lines"]]
+     kind = {(x["table"], x["key"]): x["kind"] for x in content["lines"]}
++    side = {(x["table"], x["key"]): int(x["side"]) for x in content["lines"]}
++    n_stacks = len(stacks)
+ 
+     def whole(why):
+         return dict(why_not=why, lines=[dict(line=list(k), entry=None, why_not=why) for k in asked], not_asked=[])
+@@ -456,7 +673,7 @@ def read_answer(content: dict, text: str, n_stacks: int) -> dict:
+         return whole("the text is not JSON")
+     if not isinstance(got, list):
+         return whole("the text is not one JSON list")
+-    names, entries, not_asked = names_of(content), {}, []
++    names, entries, not_asked = names_of(stacks), {}, []
+     for e in got:
+         key = e.get("line") if isinstance(e, dict) else None
+         key = tuple(key) if isinstance(key, list) and len(key) == 2 and all(type(x) is int for x in key) else None
+@@ -472,5 +689,5 @@ def read_answer(content: dict, text: str, n_stacks: int) -> dict:
+         elif len(had) > 1:
+             lines.append(dict(line=list(k), entry=had, why_not="the line was answered more than once"))
+         else:
+-            lines.append(dict(line=list(k), entry=had[0], why_not=_why_not_entry(had[0], kind[k], names, n_stacks)))
++            lines.append(dict(line=list(k), entry=had[0], why_not=_why_not_entry(had[0], kind[k], side[k], content["state"], names, n_stacks)))
+     return dict(why_not=None, lines=lines, not_asked=not_asked)
+diff --git a/tools/decider/agent_sample.py b/tools/decider/agent_sample.py
+index 32f38e9..2f5536c 100644
+--- a/tools/decider/agent_sample.py
++++ b/tools/decider/agent_sample.py
+@@ -1,7 +1,7 @@
+ """THE SENDER OF THE TIMED SAMPLE (the plan of the question, section 5 as sections 7 and 8 correct it). It makes a line for NO
+ trade: nothing is laid and no answer is held to how any line ended.
+ 
+-  python3 -m tools.decider.agent_sample --rows <wall> --trade-day YYYY-MM-DD --from-ns N --to-ns N --expect-rows N --stacks <file>
++  env -u ANTHROPIC_BASE_URL python3 -m tools.decider.agent_sample --rows <wall> --trade-day YYYY-MM-DD --from-ns N --to-ns N --expect-rows N --stacks <file>
+       --out <folder outside git> [--every 72] [--layout named|tables|both] [--models m1,m2,...] [--effort low] [--max-tokens N]
+       [--stop-at-dollars 25] [--dry]
+ 
+@@ -9,8 +9,9 @@ BUILD DAYS ONLY (2023-10-03, 2023-10-17), with no go file, as the feed's `facts-
+ the real-time feed and `agent_question.Questions`; the size of EVERY question is written, in both ways, and the sample is every
+ `--every`-th tick at which a line begins, by place, from the first, all of them. `--dry` writes the sample's questions and sends
+ nothing, makes no client and needs no key. WITHOUT `--dry` the key must be in the environment (looked at by its name only; the SDK
+-reads it its own way; this program never reads, prints or writes it) and `ANTHROPIC_BASE_URL` must not be set; both are looked at
+-before anything is walked. `--layout both` is for `--dry` alone.
++reads it its own way; this program never reads, prints or writes it; an empty one is refused as no key), and
++`ANTHROPIC_BASE_URL`, `ANTHROPIC_AUTH_TOKEN` and `ANTHROPIC_CUSTOM_HEADERS` must not be set (looked at by name): all are looked at,
++and the package imported and the client made, before anything is walked. `--layout both` is for `--dry` alone.
+ """
+ from __future__ import annotations
+ 
+@@ -22,6 +23,8 @@ import resource
+ import time
+ from pathlib import Path
+ 
++import pyarrow.parquet as pq
++
+ from root import tape
+ from root.calendar import trade_day_bounds
+ from tools.decider import agent_question as aq
+@@ -43,6 +46,8 @@ PRICES = {
+                             prompts_up_to_tokens=None, read_at=f"{_README} (input, output); {_CACHING} (cache)"),
+ }
+ FILES = ("header.json", "sizes.jsonl", "records.jsonl")
++NOT_IN_THE_SUM = ("a failed request with no usage seen is not in the sum of the charges; one whose stream broke after usage was "
++                  "seen is in it by that usage")
+ NO_GO = "no go: a build day's dry run"
+ 
+ 
+@@ -103,21 +108,32 @@ def charge(model: str, usage: dict) -> float:
+     return (p["input"] * (fresh + p["cache_write_5m_of_input"] * written + p["cache_read_of_input"] * read) + p["output"] * out) / 1e6
+ 
+ 
++def _said(x):
++    return x.to_dict() if hasattr(x, "to_dict") else x
++
++
+ def one_request(client, model: str, fixed: str, question: str, effort: str, max_tokens: int) -> dict:
+-    """One request, streamed: what came back and the seconds. A failure is said by its kind and status alone (no error text)."""
+-    began, first = time.monotonic(), None
++    """One request, streamed: what came back and the seconds. A failure is said by its class, status and `type` (a fixed word of
++    the SDK), never by its message text; where the stream broke after usage was seen, that usage is kept."""
++    began, first, stream = time.monotonic(), None, None
+     try:
+         with client.messages.stream(**request_args(model, fixed, question, effort, max_tokens)) as stream:
+             for _ in stream.text_stream:
+                 if first is None:
+                     first = time.monotonic() - began
+             message = stream.get_final_message()
++        return dict(failed=False, stop_reason=message.stop_reason, stop_details=_said(getattr(message, "stop_details", None)),
++                    answering_model=message.model, request_id=getattr(stream, "request_id", None),
++                    seconds_to_the_first_word=first, seconds_to_the_end=time.monotonic() - began,
++                    usage=message.usage.to_dict(), answer="".join(b.text for b in message.content if b.type == "text"))
+     except Exception as e:                                      # recorded and not sent again
+-        return dict(failed=True, kind=type(e).__name__, status=getattr(e, "status_code", None),
++        try:
++            seen = stream.current_message_snapshot.usage.to_dict()
++        except Exception:                                       # nothing of the answer came: no usage was seen
++            seen = None
++        return dict(failed=True, kind=type(e).__name__, status=getattr(e, "status_code", None), type=getattr(e, "type", None),
++                    request_id=getattr(stream, "request_id", None) or getattr(e, "request_id", None), usage_seen=seen,
+                     seconds_to_the_first_word=first, seconds_to_the_end=time.monotonic() - began)
+-    return dict(failed=False, stop_reason=message.stop_reason, seconds_to_the_first_word=first,
+-                seconds_to_the_end=time.monotonic() - began, usage=message.usage.to_dict(),
+-                answer="".join(b.text for b in message.content if b.type == "text"))
+ 
+ 
+ def spread(values: list) -> dict:
+@@ -126,7 +142,8 @@ def spread(values: list) -> dict:
+     return dict(least=v[0], middle=v[len(v) // 2], most=v[-1]) if v else dict(least=None, middle=None, most=None)
+ 
+ 
+-def model_summary(model: str, records: list, fixed_bytes: int, day_question_bytes: int, day_questions: int) -> dict:
++def model_summary(model: str, records: list, fixed_bytes: int, day_question_bytes: int, day_questions: int,
++                  day_largest_question_bytes: int) -> dict:
+     """What one model's requests give, and the whole trade day's charge as a projection with how it was made."""
+     ok = [r for r in records if not r["failed"]]
+     tokens = {k: sum(r["usage"].get(k) or 0 for r in ok) for k in
+@@ -135,20 +152,26 @@ def model_summary(model: str, records: list, fixed_bytes: int, day_question_byte
+                not_end_turn=[r["stop_reason"] for r in ok if r["stop_reason"] != "end_turn"],
+                seconds_to_the_first_word=spread([r["seconds_to_the_first_word"] for r in ok if r["seconds_to_the_first_word"] is not None]),
+                seconds_to_the_end=spread([r["seconds_to_the_end"] for r in ok]), tokens=tokens,
+-               charge_dollars=sum(r["charge_dollars"] for r in ok))
++               charge_dollars=sum(r.get("charge_dollars", 0.0) for r in records),
++               failed_with_usage_seen=sum(1 for r in records if r["failed"] and r["usage_seen"]), note=NOT_IN_THE_SUM,
++               largest_question_of_the_trade_day_bytes=day_largest_question_bytes,
++               largest_question_of_the_sample_bytes=max((r["question_bytes"] for r in records), default=None))
+     if not ok:
+         return dict(got, the_whole_trade_day="no request came back: nothing to project from")
+     cached = max(max(r["usage"].get("cache_read_input_tokens") or 0, r["usage"].get("cache_creation_input_tokens") or 0) for r in ok)
+     sent_bytes = sum(r["question_bytes"] for r in ok)
++    each = [(r["usage"].get("input_tokens") or 0) / (r["question_bytes"] + (0 if cached else fixed_bytes)) for r in ok]
+     if cached:
+         per_byte = tokens["input_tokens"] / sent_bytes
+         how = ("the fixed part's tokens are the cached prefix measured; a question's tokens are the uncached input per byte of the "
+                "questions sent; an answer's output is the output tokens per request; one cache write, then a read for every question "
+-               "(requests less than five minutes apart); ratios of totals: a projection, not a measurement")
++               "(one request after another, each started less than five minutes after the one before); ratios of totals: a "
++               "projection, not a measurement; beside each mean, the least, the middle one and the most over the requests")
+     else:
+         per_byte = tokens["input_tokens"] / (sent_bytes + fixed_bytes * len(ok))
+         how = ("nothing was read from or written to the cache: the input per byte of fixed part and question sent, every question "
+-               "paying both fresh; output per request; ratios of totals: a projection, not a measurement")
++               "paying both fresh; output per request; ratios of totals: a projection, not a measurement; beside each mean, the "
++               "least, the middle one and the most over the requests")
+     question_tokens = per_byte * (day_question_bytes if cached else day_question_bytes + fixed_bytes * day_questions)
+     out_tokens = tokens["output_tokens"] / len(ok) * day_questions
+     usage = dict(input_tokens=question_tokens, output_tokens=out_tokens,
+@@ -156,48 +179,68 @@ def model_summary(model: str, records: list, fixed_bytes: int, day_question_byte
+     over = PRICES[model]["prompts_up_to_tokens"]
+     biggest = max(sum(r["usage"].get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens")) for r in ok)
+     return dict(got, the_whole_trade_day=dict(charge_dollars=charge(model, usage), questions=day_questions, how=how,
+-                                              tokens_per_byte=per_byte, output_tokens_per_answer=tokens["output_tokens"] / len(ok)),
+-                a_prompt_above_the_stated_price=bool(over and biggest > over))
++                                              tokens_per_byte=per_byte, tokens_per_byte_by_request=spread(each),
++                                              output_tokens_per_answer=tokens["output_tokens"] / len(ok),
++                                              output_tokens_by_answer=spread([r["usage"].get("output_tokens") or 0 for r in ok])),
++                largest_prompt_of_the_sample_tokens=biggest, a_prompt_above_the_stated_price=bool(over and biggest > over))
+ 
+ 
+-def send(client, models: list, sample: list, fixed: str, layout: str, n_stacks: int, effort: str, max_tokens: int, stop_at: float,
++def send(client, models: list, sample: list, fixed: str, layout: str, stacks: list, effort: str, max_tokens: int, stop_at: float,
+          sink) -> tuple:
+-    """One request at a time, cheapest model first; each record flushed before the next is sent. (records, why it stopped)."""
+-    records, spent, stopped = [], 0.0, None
++    """One request at a time, cheapest model first; each record flushed before the next is sent. A model whose FIRST request fails
++    (whatever the kind) is stopped and the next one is taken. (records, the list of why anything stopped)."""
++    records, spent, stopped = [], 0.0, []
+     for model in models:
+-        for place, text in sample:
++        for number, (place, text) in enumerate(sample):
+             if spent > stop_at:
+-                return records, f"the sum of the charges passed {stop_at} dollars"
++                return records, stopped + [f"the sum of the charges passed {stop_at} dollars"]
+             got = one_request(client, model, fixed, text, effort, max_tokens)
+             record = dict(model=model, position_on_tape=place, question_bytes=len(text.encode()), **got)
+             if not got["failed"]:
+-                said = aq.read_answer(aq.read(text, layout), got["answer"], n_stacks)
++                said = aq.read_answer(aq.read(text, layout), got["answer"], stacks)
+                 record["reader"] = said
+                 record["readable"] = (got["stop_reason"] == "end_turn" and said["why_not"] is None and not said["not_asked"]
+                                       and all(x["why_not"] is None for x in said["lines"]))
+                 record["charge_dollars"] = charge(model, got["usage"])
+-                spent += record["charge_dollars"]
++            elif got["usage_seen"]:
++                record["charge_dollars"] = charge(model, got["usage_seen"])
++            spent += record.get("charge_dollars", 0.0)
++            first_failed = number == 0 and got["failed"]
++            if first_failed:
++                record["stopped_this_model"] = (f"the first request of {model} failed: {got['kind']} (status {got['status']}, type "
++                                                f"{got['type']}): nothing of this model can be measured")
++                stopped.append(record["stopped_this_model"])
+             sink.write(json.dumps(record) + "\n")
+             sink.flush()
+             os.fsync(sink.fileno())
+             records.append(record)
+-            if len(records) == 1 and got["failed"] and got["kind"] in ("AuthenticationError", "PermissionDeniedError"):
+-                return records, f"the first request was refused: {got['kind']} (status {got['status']}): nothing can be measured"
++            if first_failed:
++                break
+     return records, stopped
+ 
+ 
++def proved(ticks: int, outside: int, total: int, received: int) -> None:
++    """The walk held to the count it proved, as the feed holds its own."""
++    if ticks != received or ticks + outside != total:
++        raise Stop(f"{ticks} ticks and {outside} other rows were handed; the files hold {total}, the trade day {received}")
++
++
+ # ====================================================================================================================
+ # the run
+ # ====================================================================================================================
+-def _refuse(args, day: dt.date, rows: Path, out: Path) -> list:
+-    """Every refusal that stands before anything of the trade day is walked; the wall's files."""
++def _refuse(args, day: dt.date, rows: Path, out: Path) -> tuple:
++    """Every refusal that stands before anything of the trade day is walked; (the wall's files, the trade day's rows, the rows in
++    the files)."""
+     if day not in rtf.BUILD_DAYS:
+         raise Stop(f"refused: only trade days {[d.isoformat() for d in rtf.BUILD_DAYS]} run")
+     if not args.dry:
+-        if "ANTHROPIC_API_KEY" not in os.environ:
+-            raise Stop("ANTHROPIC_API_KEY is not in the environment: nothing is sent and nothing is walked")
++        if not os.environ.get("ANTHROPIC_API_KEY"):               # its presence alone: the value is never kept or written
++            raise Stop("ANTHROPIC_API_KEY is not in the environment or is empty: nothing is sent and nothing is walked")
+         if "ANTHROPIC_BASE_URL" in os.environ:
+             raise Stop("ANTHROPIC_BASE_URL is set: the session's base url is not ours to use: nothing is sent")
++        for name in ("ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_CUSTOM_HEADERS"):
++            if name in os.environ:
++                raise Stop(f"{name} is set: the sample is sent by the key alone: nothing is sent and nothing is walked")
+         if args.layout == "both":
+             raise Stop("--layout both is for --dry: a send names one way")
+     for path in (args.rows, args.out, args.stacks):
+@@ -216,7 +259,10 @@ def _refuse(args, day: dt.date, rows: Path, out: Path) -> list:
+         raise Stop(f"the stretch holds {counted} rows, not the {args.expect_rows} it was told to hold: nothing is started")
+     if (args.from_ns, args.to_ns) != trade_day_bounds(day):
+         raise Stop("--from-ns and --to-ns are not the trade day's own bounds: the sample is of the whole trade day")
+-    return files
++    if any(r >= args.to_ns for r in received):
++        raise Stop("rows of the trade day are received at or after --to-ns: the stretch does not hold the trade day's rows")
++    total = sum(pq.ParquetFile(p).metadata.num_rows for p in tape.stored_row_files(rows, day))
++    return files, len(received), total
+ 
+ 
+ def main(argv=None) -> int:
+@@ -246,10 +292,14 @@ def main(argv=None) -> int:
+         if args.every < 1:
+             raise Stop("--every takes a whole number from 1")
+         rows, out = Path(args.rows), Path(args.out)
+-        files = _refuse(args, day, rows, out)
++        files, received, total = _refuse(args, day, rows, out)
+         stacks = st.load_stacks(args.stacks)
+     except (Stop, rtf.Stop, st.StackStop, fr.GoRefused, FileNotFoundError) as e:
+         a.error(str(e))
++    client = None
++    if not args.dry:                                            # the package and the client before the walk
++        import anthropic
++        client = make_client()
+     print(f"count proved before the start: {args.expect_rows} rows in the stretch", flush=True)
+     out.mkdir(parents=True, exist_ok=True)
+     layouts = list(aq.LAYOUTS) if args.layout == "both" else [args.layout]
+@@ -287,6 +337,10 @@ def main(argv=None) -> int:
+             closes.append(record["closes"])
+     for s in sinks.values():
+         s.close()
++    try:
++        proved(walk.ticks, walk.outside, total, received)
++    except Stop as e:
++        a.error(str(e))
+ 
+     def summed(values):
+         out_ = {}
+@@ -312,16 +366,18 @@ def main(argv=None) -> int:
+         sizes=sizes_said,
+         note="bytes and characters only: tokens are not known without the key and none are guessed")
+     if not args.dry:
+-        import anthropic
+-        client = make_client()
++        header.update(anthropic_version=anthropic.__version__, effort=args.effort, max_tokens=args.max_tokens,
++                      stop_at_dollars=args.stop_at_dollars, prices=PRICES,
++                      state="written before the first request; this header is the one file that is written again, at the end")
++        (out / "header.json").write_text(json.dumps(header, indent=1) + "\n")
+         with (out / "records.jsonl").open("x", encoding="utf8") as sink:
+-            records, stopped = send(client, models, sample, fixed[args.layout], args.layout, len(stacks), args.effort,
++            records, stopped = send(client, models, sample, fixed[args.layout], args.layout, stacks, args.effort,
+                                     args.max_tokens, args.stop_at_dollars, sink)
+-        day_bytes = sizes_said[args.layout]["whole_question"]["sum"]
+-        header.update(anthropic_version=anthropic.__version__, effort=args.effort, max_tokens=args.max_tokens,
+-                      stop_at_dollars=args.stop_at_dollars, stopped=stopped, prices=PRICES,
++        whole = sizes_said[args.layout]["whole_question"]
++        header.update(state="written again at the end of the run; this header is the one file that is written again",
++                      stopped=stopped, note_on_the_charges=NOT_IN_THE_SUM,
+                       models={m: model_summary(m, [r for r in records if r["model"] == m], header["fixed_part"][args.layout]["bytes"],
+-                                               day_bytes, number) for m in models})
++                                               whole["sum"], number, whole["most"]) for m in models})
+     header.update(seconds=round(time.time() - began, 3),
+                   memory_at_most_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1))
+     (out / "header.json").write_text(json.dumps(header, indent=1) + "\n")
