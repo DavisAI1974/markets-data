@@ -1,0 +1,56 @@
+
+[20231003] walked 879497 stored rows (878671 of the trade day, 826 for the book alone) in 50.7 s; the first stored row's action is 'C'; seat: a book picture that stands after the first stored row's own change; calls given 7158, lines given 30659; counted (c) 0, (d) 0; {'clears_inside_the_trade_day': 0, 'ticks_with_a_side_of_the_book_empty': 0, 'most_starts_waiting': 13, 'most_calls_waiting': 9, 'most_lines_open': 2997, 'ways_open_at_the_end': {'b1': 1198, 'bq': 789, 'b2': 1323, 'b3': 2460, 'x1': 7, 'x2': 331, 'x3p': 23, 'x3q': 12, 'j1': 7, 'j2': 7}}; memory at most so far 1200 MB
+
+[20231003] (9) 7158 calls with a tick against the fitting's table ({'line20': 4579, 'line60': 2579}): 133423 compared, 0 differences; memory at most so far 1200 MB
+.
+[20231003] (10) not made of stack-calls: 0 columns []; memory at most so far 1200 MB
+
+[20231003] (10) rows of stack-calls, each at its own tick, keys in the stored order: 7158 compared, 0 differences; memory at most so far 1200 MB
+.
+[20231003] (11) the book held at 879497 stored rows; the walk of the_book: from the stored picture of the first written row (the book after that row's own change); memory at most so far 1973 MB
+
+[20231003] (11) the two readings at every exchange event's end: 1307702 compared, 0 differences; memory at most so far 1973 MB
+.
+[20231003] (12) rows of stack-lines by (table, kind) {(0, 'at the low'): 10572, (1, 'the calls of line20 that are not flips'): 1101, (1, 'the calls of line60 that are not flips'): 613, (0, 'above'): 6906, (0, 'back'): 3697, (1, 'the flips of line20'): 3478, (1, 'the flips of line60'): 1966, (0, 'higher, under the low'): 1204, (0, 'higher, under the higher low'): 1122}; not made: 307 columns (307 m__, []); memory at most so far 1973 MB
+
+[20231003] (12) m__dipole_with_at_the_origin: starts {'false': 12068, 'true': 11433}; the calls {'not on this table': 7158}; memory at most so far 1973 MB
+
+[20231003] (12) m__line60_last_call_low_steps_from_the_bail_level: starts {'above zero': 13421, 'below zero': 6735, 'zero': 3345}; the calls {'not on this table': 7158}; memory at most so far 1973 MB
+
+[20231003] (12) m__origin_line20_flips_with_less_against_the_mean_of_the_four_weighted: starts {'empty': 7, 'zero': 5, 'above zero': 11708, 'below zero': 11781}; the calls {'not on this table': 7158}; memory at most so far 1973 MB
+
+[20231003] (12) m__origin_line20_flips_with_less_against_print_steps_weighted: starts {'empty': 7, 'zero': 16, 'below zero': 11762, 'above zero': 11716}; the calls {'not on this table': 7158}; memory at most so far 1973 MB
+
+[20231003] (12) m__origin_line20_flips_with_less_against_print_steps_at_0_3: starts {'empty': 7, 'zero': 1231, 'below zero': 11115, 'above zero': 11148}; the calls {'not on this table': 7158}; memory at most so far 1973 MB
+
+[20231003] (12) m__origin_line60_flips_with_less_against_the_mean_of_the_four_at_0_9: starts {'empty': 7, 'zero': 1054, 'below zero': 11227, 'above zero': 11213}; the calls {'not on this table': 7158}; memory at most so far 1973 MB
+
+[20231003] (12) m__count_at_the_origin_with_less_against_the_mean_of_the_four_at_0_9: starts {'not on this table': 23501}; the calls {'empty': 944, 'zero': 331, 'above zero': 2901, 'below zero': 2982}; memory at most so far 1973 MB
+
+[20231003] (12) m__origin_line20: starts {'against the trade': 11574, 'with the trade': 11244, 'at zero or empty': 683}; the calls {'with the trade': 5499, 'at zero or empty': 670, 'against the trade': 989}; memory at most so far 1973 MB
+
+[20231003] (12) m__origin_size_at_the_best_quote: starts {'against the trade': 10980, 'with the trade': 11042, 'no reading': 1479}; the calls {'with the trade': 3535, 'against the trade': 3142, 'no reading': 481}; memory at most so far 1973 MB
+
+[20231003] (12) m__origin_size_of_the_best_3_levels: starts {'against the trade': 11605, 'with the trade': 11324, 'no reading': 572}; the calls {'with the trade': 3439, 'against the trade': 3514, 'no reading': 205}; memory at most so far 1973 MB
+
+[20231003] (12) rows of stack-lines at their origins ({0: 23501, 1: 7158}), 31 columns: 30659 compared, 0 differences; memory at most so far 1973 MB
+.
+[20231003] (13) members of 23501 starts against the fitting's starts and the join table: 211509 compared, 0 differences; memory at most so far 1973 MB
+
+[20231003] (13) members of 1966 flips of line60 against the fitting's calls: 7864 compared, 0 differences; memory at most so far 1973 MB
+.
+[20231003] (14) prefix up to row 85136 (just before a call's tick): 1789 calls and 5214 lines given back, 0 differences; memory at most so far 2258 MB
+
+[20231003] (14) prefix up to row 86825 (between a call's tick and its origin): 1830 calls and 5323 lines given back, 0 differences; memory at most so far 2258 MB
+
+[20231003] (14) prefix up to row 177829 (just after an origin): 2864 calls and 9146 lines given back, 0 differences; memory at most so far 2258 MB
+
+[20231003] (14) prefix up to row 386501 (between a later call's tick and its origin): 4039 calls and 15875 lines given back, 0 differences; memory at most so far 2258 MB
+
+[20231003] (14) prefix up to row 613621 (just before a later call's tick): 5368 calls and 22990 lines given back, 0 differences; memory at most so far 2258 MB
+
+[20231003] (14) prefix up to row 791543 (just after a later origin): 6443 calls and 28195 lines given back, 0 differences; memory at most so far 2258 MB
+.
+6 passed in 108.41s (0:01:48)
+PEAK seconds=109.0 mb=2258 rc=0
+EXIT=0 2026-12-29T08:39:38Z
