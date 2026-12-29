@@ -19,7 +19,7 @@ THAT DOES NOT OFFER EVERY PIECE. Counted on the stored layers (`scratch-kept-s51
 - of the 86 base stacks, 14 start on the flips of line60, 47 on "higher, under the low" and 25 on the five kinds of start: 72 of the 86 read a start of table 0.
 SO: asked only at ticks with a call, the agent would never be asked at 72 of the base stacks' starts nor at any start of table 0. His rule ("no possible layer or strategy gets dropped. Everything should be
 available and the agents decide which to chose") gives the measure: THE AGENT IS ASKED WHEREVER A LINE BEGINS. That is 14,565 | 13,345 questions a trade day, not 5,777 | 5,213; the cost and the hours of
-the message grow by about two and a half. PUT TO HIM WITH THE NEW FIGURES before the whole-day run; the timed sample is the same 200 questions either way.
+the message grow by about two and a half. PUT TO HIM WITH THE NEW FIGURES before the whole-day run; the timed sample is the same 200 questions either way. (CORRECTED BY REVIEWER RUN 1120, B-1: NOT SO: the 200 are every 72nd tick at which a line begins, so the sample already stands on the corrected place of asking; 12,434 of the 14,565 ticks at which a line begins on 2023-10-03 hold no call.)
 
 ## 2. When the agent is asked, and what it is handed (everything known at the tick; nothing later)
 
@@ -87,3 +87,36 @@ model's answers can be read. IT MAKES A LINE FOR NO TRADE: nothing is laid, no a
    `--dry` checked here; the sending itself cannot be checked without a key and is said so.
 3. AFTER THE SAMPLE AND HIS CHOICE OF MODEL: the trader of section 4 and the whole-day run under its own go file. Not in this build.
 ONE builder run for 1 and 2 after reviewer run 1120's read of this plan; one reviewer's read of its diff; one audit.
+
+## 7. CORRECTED AFTER REVIEWER RUN 1120 (2026-12-29 UTC; its report: `paper-trading-20261123/reviews-20261124/REVIEW_RUN_1120_THE_MENDS_THE_THREE_STORED_PROGRAMS_AND_THE_PLAN_OF_THE_QUESTION.md`). WHERE THIS SECTION AND THE SECTIONS ABOVE DIFFER, THIS SECTION STANDS.
+
+MUST, before anything is built:
+- A-1, NO `why` AND NO FILE OF STACKS WHOLE IS EVER HANDED (it replaces "(d) ... with the stack's `why`" and "(e) ... the file of stacks whole"). The `why` texts of the 86 say which stacks summed positive and which negative
+  over trade days ("K.6, part A: the positive numbers better"; "part B: the negative numbers to level"), and THE STACKS ARE FITTED TO THE THREE TRADE DAYS, 2023-10-03 and 2023-10-17 among them: a count over a trade day
+  and a ranking, handed at the first tick. EACH STACK IS HANDED BY ITS NUMBER AND ITS OWN WORDS ONLY (`root.fitting_walk.words_of`: its starts, its count, its layers, its way out), and the fixed part says ONCE, for all
+  stacks alike, that they were fitted on trade days that include the one asked. A CHECK HOLDS IT: no `why` string of the file stands in any question or in the fixed part.
+- A-2, THE QUESTION KEEPS ITS OWN FULL STATE FROM THE CALLS HANDED (it replaces "from a `Trader`'s state" for these two): the stack trader keeps the last flip at or above and the count that came over ONLY for the keys
+  its own stacks use (stack_trader.py 92, 94, 128 to 139), so any other key would read "none yet" where a flip stood. The question's own state: 2 lines by 5 standings by every tenth; 2 lines by 51 forms by both
+  readings; made by the same statements. A CHECK holds each value against the walk's own `last_flip_at_or_above` and `came_over` (`root/fitting_walk.py` 260 to 281) on real lines, keys outside the 86 stacks among them.
+- A-3, FOR THE TRADER OF SECTION 4 (not for the question or the sample; nothing of it is built now): an answer goes through the walk's `spec` and `why_not_said` (a JSON list is not the tuple the flip against is
+  matched as); the conditions at the taking are the trader's own (stack_trader.py 262 to 296): a take on a line marked apart, on a line already closed at the origin, or with a quote missing is RECORDED WITH ITS REASON
+  AND NOT LAID; the mark and the ending (258 to 259, 326 to 345) are part of it; each take has its own slot (the trader's one slot a stack does not hold many open at once).
+
+SHOULD, taken into the plan:
+- B-2, THE CALLS: each line of table 1 is handed ITS OWN CALL'S ROW whole (the call was made at an earlier tick of its exchange event at 3,643 | 3,290 of the ticks where such a line begins), and every question holds the
+  LAST CALL and the LAST FLIP of each line and way, each with its place: so the numbers of a call made at a tick that begins no line (3,657 | 3,303 ticks) still reach a question.
+- B-3, beside each base stack's `passes`: whether the line is apart for it, whether a quote is missing, whether the line is closed at the origin for its way out; the question says that `passes` is the stack's layers
+  read on the line, not "the stack traded it" (an open trade and the rule `prove` are the stack's own and are not shown: showing them would make a question depend on earlier trades).
+- B-4, the row of `stack-lines` is handed WHOLE: `origin_received_ns` and `origin_position_on_tape` too; the fixed part says that only `bq` and `x3q` can hold a word at the origin and that an empty cell of the other
+  eight says nothing about a later close.
+- B-5, CLOSES OF EARLIER LINES AT OR BEFORE THE TICK are known at the tick and were left out: a narrowing. They are information about earlier lines' ends (price paths already seen), not results of the agent's trades.
+  HIS TO SAY whether they are handed; until he says, they are not, and the fixed part says they are not.
+- B-6, the seconds an answer takes are the timed sample's (a lone request); in the whole-day run, where answers are sent side by side, the second entry (at the first tick after the answer's seconds) uses the
+  model's seconds as the sample measured them for a question of that size, and says so; where the line has already closed by then, that reading records "closed before the answer" and lays nothing.
+- B-7, the checks: every reading of every base stack on every line, PASSING OR NOT, is held against the walk's own reading (not only the lines the 86 took); the kept trades with the real-time keys
+  (`paper-trading/the-stack-trader-on-the-real-time-root-trade-day-20231003-20261227/stack-trades.jsonl.gz`) go with questions built from the real-time ROOT, the set with the stored keys with nothing here; the prefix
+  check is made ON THE REAL-TIME ROOT OVER CUT ROWS (at the cuts the cut-tape check already uses), not over the stored layers.
+- the slip of section 2 (a): the 317 members are the 250 of the count (five families over the 51 forms, less the five made before) and 67 others; the five tables hold 255 cells, five of which are among the 67's count.
+- the sample takes every 72nd tick and ALL 203 it gives (not the first 200: the last three are the end of the trade day).
+NOT SETTLED BY HIS WORD (the review's (C) 14): his answer was given to "asked at every tick with a call"; asking wherever a line begins is PUT TO HIM and nothing is built on it before he answers.
+THE SAMPLE'S COST was told him as about 8 dollars; this plan says about 10 with a stop at 25: told him with the correction.
